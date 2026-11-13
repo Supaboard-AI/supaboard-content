@@ -193,6 +193,8 @@ statsCount: 0
 
 A semantic layer written up front is the right choice when a data team exists to maintain it, or when enterprise procurement mandates one. If you have neither, the definitions can still be captured as people use the system. Supaboard learns your definitions from corrections instead of needing a modelling project first: a thumbs-down becomes a rule, and approved SQL becomes a verified example.
 
+The table shows how six tools scored on learning from corrections and on accuracy evals, on a 12-job test of 60 tools (14 Oct 2026).
+
 | Tool | Learns from corrections | Accuracy evals | Score out of 12 | Notes |
 | --- | --- | --- | --- | --- |
 | Supaboard | Y | Y | 11.5 | Learns definitions from corrections |
