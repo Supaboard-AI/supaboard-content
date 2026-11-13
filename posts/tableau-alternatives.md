@@ -1,10 +1,17 @@
 ---
 slug: tableau-alternatives
 status: published
-title: 'Tableau Alternatives: Top BI Tools Compared in 2026'
+# Q3 (2026-11-13) title and description. Variant not applied:
+#   title: Best Tableau Alternatives in 2026, Compared by Use Case
+#   description: Tableau alternatives compared for teams that want answers without waiting on anyone: what each tool does well, where it falls short, and who should stay.
+# Before:
+#   title: 'Tableau Alternatives: Top BI Tools Compared in 2026'
+#   description: >-
+#     Tableau is strong for visual exploration and priced accordingly. How the
+#     alternatives compare, and when the whole category is wrong for you.
+title: 'Tableau Alternatives (2026): Which BI Tool Fits Your Team?'
 description: >-
-  Tableau is strong for visual exploration and priced accordingly. How the
-  alternatives compare, and when the whole category is wrong for you.
+  Tableau is strong for visual exploration. See how the alternatives compare, who should stay on Tableau, and when a different kind of tool fits better.
 category: product
 tags:
   - SaaS

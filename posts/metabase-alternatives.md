@@ -1,11 +1,18 @@
 ---
 slug: metabase-alternatives
 status: published
-title: Metabase Alternatives Compared for 2026
+# Q3 (2026-11-13) title and description. Variant not applied:
+#   title: Metabase Alternatives Compared: What Metabase Leaves Out
+#   description: What Metabase ships and what it leaves partial or missing on a 12-job test of 60 tools (14 Oct 2026), and which alternative fits which kind of team.
+# Before:
+#   title: Metabase Alternatives Compared for 2026
+#   description: >-
+#     Metabase is easy to start with and awkward to white label. How the
+#     alternatives compare on embedding, multi-tenancy, support and on pricing
+#     shape.
+title: 'Metabase Alternatives (2026): When to Stay, When to Switch'
 description: >-
-  Metabase is easy to start with and awkward to white label. How the
-  alternatives compare on embedding, multi-tenancy, support and on pricing
-  shape.
+  Stay on Metabase if dashboards and an SQL editor are enough. If you need reports, AI workflows or accuracy evals, see how the alternatives compare.
 category: product
 tags:
   - Product
