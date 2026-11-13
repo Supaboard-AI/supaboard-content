@@ -10,7 +10,7 @@ category: engineering
 tags:
   - Tech
 publishedAt: '2026-06-16'
-updatedAt: '2026-08-28'
+updatedAt: '2026-11-13'
 readMinutes: 32
 readLabel: 32 Min Read
 author:
@@ -188,6 +188,23 @@ statsCount: 0
 <!-- section:content-1 -->
 
 **TLDR:** A semantic layer is the governed body of business meaning, the metrics, entities, relationships, and verified logic, that sits between raw data and the people or AI agents querying it, so every question is answered from shared definitions instead of guesswork. For a decade it was a quiet convenience inside BI tools. In 2026 it became load-bearing infrastructure, because AI agents amplify the cost of an undefined metric: a dashboard with a wrong number gets caught in review, but an agent confidently citing the same number ships it straight into a decision. This guide defines the layer precisely, traces its history from LookML to the agentic era, maps the 2026 vendors (dbt, now Fivetran + dbt Labs; Cube; AtScale; Looker; Malloy; and our own approach at Supaboard), separates real semantic layers from prompt wrappers, and gives you a seven-question framework to choose one. The category is crowded, and we are one player in it, not the only answer.
+
+### When a semantic layer is the right choice, and when it is not
+
+A semantic layer written up front is the right choice when a data team exists to maintain it, or when enterprise procurement mandates one. If you have neither, the definitions can still be captured as people use the system. Supaboard learns your definitions from corrections instead of needing a modelling project first: a thumbs-down becomes a rule, and approved SQL becomes a verified example.
+
+| Tool | Learns from corrections | Accuracy evals | Score out of 12 | Notes |
+| --- | --- | --- | --- | --- |
+| Supaboard | Y | Y | 11.5 | Learns definitions from corrections |
+| Omni | Y | Y | 9.5 | Built on a semantic model a data team maintains |
+| Snowflake CoWork | Y | P | 9 | Snowflake customers only |
+| Databricks Genie | Y | Y | 8 | Databricks only |
+| Hex | Y | Y | 7.5 | For data scientists |
+| Sigma | P | N | 7.5 | Quote only, needs a warehouse |
+
+_12-job capability test of 60 tools, scored from official product, docs and pricing pages, 14 Oct 2026. Y = shipped, P = partial. N = not found. (V) = from the vendor's own pages._
+
+[Get your first weekly review in 7 days →](https://auth.supaboard.ai/onboard/register)
 
 ## What a semantic layer actually is
 
@@ -430,7 +447,7 @@ Supaboard is the one AI agent that does the whole analyst job on your own databa
 
 Here is the honest closing thought, and it is also why I do not think this is a zero-sum fight. A mature Supaboard agent's accumulated rules and examples are an emergent semantic layer, authored by feedback rather than by engineers, which is why I believe most teams will end up with a governed layer whether or not they ever sat down to build one. The bet is not that we model better than Cube. It is that most organizations will never hand-build the Cube model, so the layer has to assemble itself from use. If your team has the engineers and the patience, build the authored layer and you will get correctness by construction. If you do not, the layer can still emerge, and that is the gap we exist to fill. Either way, the conclusion I opened with holds: the semantic layer is the new database, and in 2026 it stopped being optional.
 
-If you want to see the emergent-layer approach concretely, [docs.supaboard.ai/agents](https://docs.supaboard.ai/agents) walks through how rules, examples, memory and evals fit together, and Objection.ai runs eleven sources through it with no data analyst on staff. Pricing is per editor, viewers are free, and the price is published on the [pricing page](/pricing).
+If you want to see the emergent-layer approach concretely, [docs.supaboard.ai/agents](https://docs.supaboard.ai/agents) walks through how rules, examples, memory and evals fit together. Pricing is per editor, viewers are free, and the price is published on the [pricing page](/pricing).
 
 <!-- section:content-8 -->
 
