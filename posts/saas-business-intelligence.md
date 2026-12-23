@@ -9,9 +9,9 @@ category: data
 tags:
   - SaaS
 publishedAt: '2025-12-30'
-updatedAt: '2026-08-28'
-readMinutes: 13
-readLabel: 13 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 14
+readLabel: 14 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -44,6 +44,8 @@ sections:
     heading: What Is Embedded BI?
   - id: content-6
     heading: Popular SaaS Business Intelligence Tools in 2026
+  - id: content-11
+    heading: What are the latest B2B SaaS and AI growth benchmarks?
   - id: content-7
     heading: Future of Business Intelligence in SaaS
   - id: content-8
@@ -453,6 +455,35 @@ A phased, outcome-driven approach works best for SaaS teams.
     
 
 > **Key takeaway:** SaaS BI success depends more on adoption and clarity than on advanced technology alone.
+
+<!-- section:content-11 -->
+
+## What are the latest B2B SaaS and AI growth benchmarks?
+
+**Recent surveys put median growth for private B2B SaaS companies somewhere between 10% and 22% a year, depending on who was measured. AI-native companies report faster growth at every size. Compare yourself only with companies of similar revenue.** The sources are below.
+
+| Source | Who was measured | Median growth |
+|---|---|---|
+| [ChartMogul data in Growth Unhinged, December 2026](https://www.growthunhinged.com/p/saas-growth-benchmarks-2026) | 661 B2B SaaS companies above $250k ARR | 10-15%, with the top quarter above 40% |
+| [SaaS Capital, 2026 survey](https://www.saas-capital.com/research/private-saas-company-growth-rate-benchmarks/) | More than 1,000 private B2B SaaS companies | 22% in 2025, down from 25% in 2024 |
+
+High Alpha's 2025 survey splits growth by how central AI is to the product:
+
+| Annual recurring revenue | AI-native | AI added to an existing product |
+|---|---|---|
+| Under $1M ([High Alpha](https://www.highalpha.com/blog/does-it-pay-to-be-ai-native-growth-rates-for-ai-companies)) | 100% | 75% |
+| $5M to $20M ([High Alpha](https://www.highalpha.com/blog/does-it-pay-to-be-ai-native-growth-rates-for-ai-companies)) | 90% | 33% |
+| Over $50M ([High Alpha](https://www.highalpha.com/blog/does-it-pay-to-be-ai-native-growth-rates-for-ai-companies)) | 38% | 16% |
+
+The first two medians differ because the samples do. One reads billing data and the other asks companies to report their own growth. Before you use a benchmark in a board deck, match the revenue band, the year and the definition of growth.
+
+### What should you look for in sales analytics software for SaaS?
+
+- **Recurring revenue handled properly.** New, expansion, contraction and churned revenue need to be separate.
+- **CRM and billing joined.** A closed deal and a paying customer are different records, and the gap between them matters.
+- **Cohorts.** You should be able to follow customers by the month they signed up.
+- **Pipeline history.** Check that it stores what the pipeline looked like last month, as well as today.
+- **Visible logic.** Anyone should be able to see how a number was calculated.
 
 <!-- section:content-7 -->
 

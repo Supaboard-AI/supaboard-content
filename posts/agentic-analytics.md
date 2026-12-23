@@ -1,7 +1,7 @@
 ---
 slug: agentic-analytics
 status: published
-title: 'One Analyst Agent vs Traditional BI: What Changes'
+title: 'Agentic Analytics vs Traditional BI: What Changes'
 description: >-
   Traditional BI tells you what happened. Agentic analytics runs the
   investigation. How the two differ, and three demo tests that separate them.
@@ -19,12 +19,12 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/agentic-analytics/0491783d9334144c.png
-  alt: '"One Analyst Agent vs Traditional BI: What Changes" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/agentic-analytics/defecb310ba8786a.png
+  alt: '"Agentic Analytics vs Traditional BI: What Changes" — Supaboard blog cover'
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/705a3f2f4387fd93.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/5d57c3f8ecca9d00.png
 sections:
   - id: content-1
     heading: Agentic Analytics vs. Traditional BI Tools

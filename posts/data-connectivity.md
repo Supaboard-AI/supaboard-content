@@ -10,9 +10,9 @@ category: engineering
 tags:
   - Tech
 publishedAt: '2026-03-25'
-updatedAt: '2026-08-28'
-readMinutes: 14
-readLabel: 14 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 16
+readLabel: 16 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -48,9 +48,11 @@ sections:
   - id: content-6
     heading: Benefits of Data Connectivity for Businesses
   - id: content-16
-    heading: 'What Connectivity Looks Like in Practice'
+    heading: What Connectivity Looks Like in Practice
   - id: content-11
     heading: 'Application integration vs data integration: what is the difference?'
+  - id: content-17
+    heading: 'What is connector extensibility, and when does it matter?'
   - id: content-7
     heading: Frequently Asked Questions
   - id: content-15
@@ -437,6 +439,38 @@ The two mistakes teams make are symmetrical:
 **Using data integration to run a workflow.** A warehouse refreshed every four hours cannot trigger anything time-sensitive. If a customer needs an email when their trial lapses, a batch job is the wrong instrument regardless of how clean the model is.
 
 Most companies need both, and they are separate purchases with separate failure modes. The clarifying question is what happens when the thing runs: if the answer is "a system does something," that is application integration. If it is "a person can ask something," that is data integration.
+
+<!-- section:content-17 -->
+
+## What is connector extensibility, and when does it matter?
+
+**Connector extensibility means you can add or change a connection yourself when the vendor has no ready-made one. It matters when a system you depend on is niche, built in-house or changes often. Without it, you wait for the vendor's roadmap or export files by hand.**
+
+The benefits are practical:
+
+- **Coverage.** An internal tool or regional payment provider can sit beside the well-known sources.
+- **Control over scope.** You choose which fields come across, which helps when some of them are sensitive.
+- **Less waiting.** When an API changes, your team can fix the connection.
+
+The cost is ownership. A custom connector is software, so someone has to look after its credentials, errors and updates.
+
+Vendors handle this differently. [Airbyte's documentation](https://docs.airbyte.com/platform/connector-development) recommends its Connector Builder for most API sources and offers code-based kits for the rest. [Fivetran's Connector SDK](https://fivetran.com/docs/connector-sdk) lets you write a connector in Python and run it on Fivetran. Supaboard takes a third route: it reads databases and warehouses directly, and any tool with an MCP server can be [connected by URL](/product/data-connections) and read live.
+
+### Which integration software suits a mid-market SaaS company?
+
+Start with the job. To move large tables into a warehouse on a schedule, look at pipeline tools such as Airbyte or Fivetran. To make one app act when another changes, look at application integration. Then ask four things: how the price grows with row volume, what happens when a source schema changes, who fixes a failed sync at night, and how you would add a source that is not on the list.
+
+### How do software companies embed connectivity in their products?
+
+Most build a shared connector layer once and let every feature use it, so each team is not writing its own login and retry code. UiPath's [Integration Service](https://docs.uipath.com/integration-service/automation-cloud/latest) and Google Cloud's [Integration Connectors](https://docs.cloud.google.com/integration-connectors/docs/overview) are two examples. If you are building this yourself, plan for expired credentials, rate limits and separate access for each customer before the second connector, because all three get harder to add later.
+
+### What about mainframe data?
+
+It still matters: IBM says mainframes [handle over 70% of transactional workloads](https://www.ibm.com/think/topics/mainframe). Few teams want analysts querying one directly. The usual pattern has three steps:
+
+1. **Copy it out.** Replicate changes into a database or warehouse. [IBM's replication product](https://www.ibm.com/products/data-replication), for example, lists Db2 for z/OS, VSAM and IMS as sources.
+2. **Describe it.** Translate field names and codes into words people use, and write down where each table came from.
+3. **Check it.** Reconcile totals with the mainframe's own reports before anyone relies on them, including any AI tool.
 
 <!-- section:content-7 -->
 

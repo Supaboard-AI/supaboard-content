@@ -141,6 +141,8 @@ statsCount: 0
 
 ## Introduction
 
+**A database records day-to-day transactions, such as orders and logins, and is built for fast reads and writes of single records. A data warehouse collects data from several of those systems and is built for analysis across millions of rows. A data lake stores raw files of any type until someone needs them.**
+
 In data-driven world, every application, website, and business decision depends on how information is stored and managed. Whether you are running an e-commerce platform, building a SaaS product, or analyzing customer behavior, your data infrastructure plays a critical role in performance, reliability, and growth.
 
 However, many teams struggle to choose between **databases, data warehouses, and data lakes**. Using the wrong system can lead to slow applications, rising costs, unreliable reports, and limited analytical capabilities. At the same time, modern businesses generate more data than ever, making this decision even more important.

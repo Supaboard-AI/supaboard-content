@@ -9,9 +9,9 @@ category: data
 tags:
   - AI
 publishedAt: '2026-05-04'
-updatedAt: '2026-08-28'
-readMinutes: 7
-readLabel: 7 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 8
+readLabel: 8 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -40,6 +40,8 @@ sections:
     heading: Major Challenges and Limitations
   - id: content-5
     heading: Future Trends in AI Predictive Analytics for 2026 and Beyond
+  - id: content-9
+    heading: How should hospitals compare clinical AI tools?
   - id: content-6
     heading: Frequently Asked Questions
   - id: content-7
@@ -243,6 +245,27 @@ In India, growth will be driven by affordable cloud AI, integration with Ayushma
 -   Remote Patient Monitoring & Telemedicine platforms
     
 -   Central Hospital Command Centers
+
+<!-- section:content-9 -->
+
+## How should hospitals compare clinical AI tools?
+
+**Ask for results from hospitals like yours, measured by someone other than the vendor. Then test the tool on your own patients before it reaches a ward. A strong published score does not guarantee the same result somewhere else.**
+
+The Epic Sepsis Model shows why. An [external validation in JAMA Internal Medicine](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307) covered 27,697 patients at Michigan Medicine and found an area under the curve of 0.63, below what the developer had reported. At the alert threshold studied, the model [identified 33% of sepsis cases](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307). The study was published in 2021, so ask what has changed in the current version.
+
+For daily workflows, compare tools on these points:
+
+- **Evidence:** independent studies, with the patient group described.
+- **Alert load:** how many alerts each clinician would see in a shift, and how many would be right.
+- **Fit:** whether it appears inside the record system or needs another login.
+- **Oversight:** who reviews a recommendation, and how a clinician can override it.
+- **Monitoring:** how you would notice that accuracy has slipped.
+- **Regulation:** whether it counts as a medical device where you work.
+
+### Using the predictive models in Epic
+
+A model built into the record puts a risk score where staff already work. It is also easy to switch on without a local check, so run one first. Track its results after launch as you would for any clinical change. Supaboard is an analytics tool for operational and financial questions. It is not a clinical decision tool.
 
 <!-- section:content-6 -->
 

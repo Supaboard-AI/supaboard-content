@@ -9,9 +9,9 @@ category: product
 tags:
   - SaaS
 publishedAt: '2026-05-11'
-updatedAt: '2026-08-28'
-readMinutes: 7
-readLabel: 7 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 9
+readLabel: 9 Min Read
 author:
   name: Subhrajyoti Modak
   title: Co-Founder & CTO
@@ -40,6 +40,8 @@ sections:
     heading: Quick Comparison Table
   - id: content-7
     heading: How to Choose the Right ThoughtSpot Alternative
+  - id: content-9
+    heading: What changed at ThoughtSpot in 2026?
   - id: content-6
     heading: Frequently Asked Questions
   - id: content-8
@@ -261,6 +263,22 @@ Align your choice with priorities: answers without a data team (Supaboard), cost
 -   [ThoughtSpot Pricing Overview](https://www.thoughtspot.com/pricing)
     
 -   [BI Trends and Alternatives 2026](https://www.getdot.ai/blog/thoughtspot-alternatives)
+
+<!-- section:content-9 -->
+
+## What changed at ThoughtSpot in 2026?
+
+**ThoughtSpot spent 2026 adding AI agents, data preparation and a self-hosted option. Its [press page](https://www.thoughtspot.com/press) lists no change of ownership or headquarters for the year.**
+
+The announcements most likely to affect a buying decision are:
+
+- **February:** Agentic Data Prep, for preparing data with AI.
+- **March:** Spotter Semantics, and Spotter for Industries.
+- **June:** closer work with Snowflake Cortex AI and semantic views.
+- **October:** AgentSpot, for teams working with AI agents together.
+- **November:** Customer Hosted Deployment, plus a deeper integration with Claude.
+
+The last one matters if you ruled ThoughtSpot out because it had to run in the vendor's cloud. Ask which features the self-hosted version includes, since new deployment options do not always match the cloud product at first. If your reason for looking elsewhere was modelling effort or price, these releases do not settle it. Test both again with your own data.
 
 <!-- section:content-6 -->
 

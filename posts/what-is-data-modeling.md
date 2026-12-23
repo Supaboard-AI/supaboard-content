@@ -141,6 +141,8 @@ statsCount: 0
 
 ## Introduction
 
+**Data modeling is the process of defining what data a business stores, how it is structured and how the pieces relate. In software engineering it shapes the application's database. In analytics it shapes the tables that reports are built on. The three usual levels are conceptual, logical and physical.**
+
 When I first came across **data modeling**, I admit, I thought it sounded a bit too technical, just another step in the **world of databases**. But the more I worked with it, the more I realized it’s like the backbone of any well-organized data system. A good data model makes information easy to access and understand. A messy model can turn a strong database into a problem.
 
 Whether you’re creating a new database or trying to make sense of an existing one, understanding data modeling is what helps your data actually work for you.

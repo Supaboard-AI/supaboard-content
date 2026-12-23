@@ -9,9 +9,9 @@ category: data
 tags:
   - Dashboard
 publishedAt: '2026-02-10'
-updatedAt: '2026-08-28'
-readMinutes: 12
-readLabel: 12 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 13
+readLabel: 13 Min Read
 author:
   name: Sriyanshu Mishra
   title: Data Analyst
@@ -44,6 +44,8 @@ sections:
     heading: How AI Is Changing Business Intelligence Dashboards
   - id: content-10
     heading: How do you build a decision-making dashboard?
+  - id: content-13
+    heading: What is a pinboard in a BI tool?
   - id: content-11
     heading: Frequently Asked Questions
   - id: content-12
@@ -433,6 +435,27 @@ A decision-making dashboard differs from a reporting dashboard in what it is for
 **6. Delete on a schedule.** Dashboards accumulate because nobody is responsible for removing them. Review quarterly and archive anything whose decision no longer exists — usage data makes this an easy call rather than a political one.
 
 The test of a decision-making dashboard is not whether people like it. It is whether anything different happened because of it. If the answer is no after a quarter, the problem is step one.
+
+<!-- section:content-13 -->
+
+## What is a pinboard in a BI tool?
+
+**A pinboard is a page where you collect charts from different reports by "pinning" them. Some tools use the word dashboard for the same thing. The feature to check is what a pinned chart does afterwards: whether it stays live, keeps its filters and opens the detail behind it.**
+
+The names and behaviour vary. ThoughtSpot calls its version a [Liveboard](https://docs.thoughtspot.com/cloud/latest/liveboards), and you can pin charts and tables to any one you created. In Power BI, you [pin visuals from a report to a dashboard](https://learn.microsoft.com/en-us/power-bi/create-reports/service-dashboard-create). Microsoft notes that a single pinned visual is a snapshot with a link back, while a pinned report page stays live.
+
+When you compare tools, pin one chart and test these:
+
+- **Freshness.** Change the source data. Does the pinned chart update, and does it show when?
+- **Edits.** Change the original chart. Does the pinned copy follow, or are there now two versions?
+- **Filters.** Can one date filter control everything on the page?
+- **Permissions.** Does a colleague with less access see less data?
+- **Detail.** Can you click through to the rows behind a number?
+- **Tidying up.** Can you see who owns a board and when it was last opened?
+
+### What should a sales overview dashboard show?
+
+It should connect sales activity to money. Show closed revenue against target, open pipeline by stage, average deal size and invoices still unpaid. A month can look strong on closed deals while cash is late, and a sales page that includes collections shows both. Give each number a comparison, such as last month or the target, so a reader knows whether to act.
 
 <!-- section:content-11 -->
 

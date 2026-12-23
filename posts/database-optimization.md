@@ -10,9 +10,9 @@ category: engineering
 tags:
   - Tech
 publishedAt: '2026-04-21'
-updatedAt: '2026-08-28'
-readMinutes: 15
-readLabel: 15 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 17
+readLabel: 17 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -37,6 +37,8 @@ sections:
     heading: Database Optimization Techniques
   - id: content-5
     heading: Common Database Optimization Mistakes
+  - id: content-9
+    heading: How do you reduce storage bloat when storage and compute are separate?
   - id: content-7
     heading: What are the most common database optimization techniques?
   - id: content-6
@@ -467,6 +469,29 @@ Instead of fixing queries, teams upgrade instances or move to distributed setups
 Many teams don’t track slow queries until users complain. No visibility into query time, locks, or spikes. One production issue we worked on was caused by a single unoptimized query running repeatedly, no alerts, no logs. Monitoring should be in place before problems show up.
 
 > _Performance optimization becomes even more important when working with_ [**AI-powered business intelligence systems**](/blog/best-ai-bi-tools)**.**
+
+<!-- section:content-9 -->
+
+## How do you reduce storage bloat when storage and compute are separate?
+
+**Remove dead rows, shorten how long old versions are kept, and stop storing copies nobody uses. In a cloud database, storage grows quietly because you can pause compute while every retained version of the data stays on the bill.**
+
+- **Let vacuum keep up.** In PostgreSQL, an update or delete [does not immediately remove the old row](https://www.postgresql.org/docs/current/routine-vacuuming.html). Autovacuum reclaims that space for reuse, but usually does not hand it back to the operating system. A full rewrite does, and it locks the table while it runs.
+- **Set history on purpose.** Snowflake [charges storage for historical data](https://docs.snowflake.com/en/user-guide/data-cdp-storage-costs) kept for Time Travel and Fail-safe. A table that is rewritten daily can hold many old copies of itself.
+- **Use temporary table types for temporary data.** Snowflake's transient and temporary tables have no Fail-safe period, so they suit staging data you can rebuild.
+- **Drop what nobody reads.** Old backups, abandoned test tables and unused indexes are often the easiest saving.
+
+### What speeds up joins in distributed warehouses?
+
+Most of the time goes on moving rows between machines, so the aim is to move fewer of them.
+
+1. **Filter first.** Reduce both tables before the join.
+2. **Keep matching rows together.** In Redshift, AWS recommends [using the join column as the distribution key](https://docs.aws.amazon.com/redshift/latest/dg/c_best-practices-best-dist-key.html) on both the fact table and one dimension table.
+3. **Let small tables travel.** BigQuery can [send a small table to every worker](https://docs.cloud.google.com/bigquery/docs/best-practices-performance-compute). Google suggests putting the largest table first in the join, then the smallest.
+4. **Join on integers.** The same Google guide prefers integer keys to text ones.
+5. **Cluster very large tables with care.** Snowflake lists join columns as candidates for [clustering keys](https://docs.snowflake.com/en/user-guide/tables-clustering-keys), but says the cost means they do not suit every table.
+
+Read the query plan before and after each change. If the rows moved between machines did not fall, the change did not help the join.
 
 <!-- section:content-7 -->
 

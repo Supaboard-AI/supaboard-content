@@ -12,9 +12,9 @@ tags:
   - Dashboard
   - Finance
 publishedAt: '2026-02-16'
-updatedAt: '2026-10-19'
-readMinutes: 4
-readLabel: 4 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 6
+readLabel: 6 Min Read
 author:
   name: Subhrajyoti Modak
   title: Co-Founder & CTO
@@ -37,6 +37,8 @@ sections:
     heading: '2. Accounts receivable dashboard: which payments need attention?'
   - id: content-4
     heading: '3. Combined dashboard: what needs a decision?'
+  - id: content-6
+    heading: 'More examples: which dashboard fits which finance team?'
   - id: content-5
     heading: Take the review into Supaboard
 featured:
@@ -174,6 +176,40 @@ Trace actual bank movements to explain cash changes. Falling overdue balances ma
 Revenue covers a period; receivables describe a snapshot. September receivables must include older unpaid invoices. Show the entity, currency, reporting date and last refresh alongside each view.
 
 The review agenda is straightforward: confirm scope, discuss material changes, inspect supporting records, and assign owners and review dates. Customer A’s dispute becomes an action.
+
+<!-- section:content-6 -->
+
+## More examples: which dashboard fits which finance team?
+
+**The best layout depends on who opens the dashboard and what they decide. A manufacturing controller needs ERP and bank data to agree, an FP&A lead needs plan against actual, and a branch screen needs one number people can read from across the room.**
+
+| Dashboard | Main question | What to show | Data to join |
+|---|---|---|---|
+| Manufacturing finance | Does the ERP agree with the bank? | Cash by entity, unmatched payments, inventory value, supplier payments due | ERP ledger, bank transactions |
+| FP&A | Where are we off plan, and will it last? | Budget, actual and latest forecast by department | Ledger, budget, headcount plan |
+| Equity plan | How long will the option pool last? | Granted, vested, exercised and still available | Cap table, hiring plan |
+| Branch screen | Are we on track today? | One to three totals and the time of the last update | Sales or transactions |
+| Customer app, after login | What do I have, and what needs me? | Balance, recent activity, next payment, one alert | Account and transaction records |
+
+### Manufacturing: ERP and bank data together
+
+Start with the match. Join bank transactions to ERP payments on reference and amount, then show what is left over on each side. Totals that differ usually come down to timing, bank fees or a payment booked to the wrong entity. Until that list is short, a consolidated cash figure is an estimate.
+
+### FP&A dashboards for mid-market companies
+
+Products differ less in their charts than in where the plan lives. Planning tools hold the budget and forecast themselves. BI tools read a budget you keep elsewhere. If you mainly need to report against a plan that rarely changes, a BI dashboard may be enough. If several departments edit the plan each month, you need somewhere to manage versions and approvals.
+
+### Equity plan dashboards
+
+The useful figure is runway: shares left in the pool divided by shares you expect to grant each month. It tells finance when to ask the board for more, and what a hiring plan will use up.
+
+### Real-time dashboards on branch screens
+
+Check how often the screen itself updates, as well as the data. Geckoboard, for example, says layout changes reach a paired display at the next overall refresh, [every 12 hours](https://support.geckoboard.com/en/articles/6055746-use-send-to-screen-to-display-your-dashboards), unless you refresh it remotely. Power BI has a [full-screen view](https://learn.microsoft.com/en-us/power-bi/explore-reports/end-user-report-view) for large displays. Leave customer names and individual balances off any screen the public can see.
+
+### The first screen of a finance app
+
+After login, people want to know their balance, what just happened and whether anything needs attention. Put those first. Charts can wait for the next screen, and an alert should name the action, such as "Card payment failed: update card".
 
 <!-- section:content-5 -->
 

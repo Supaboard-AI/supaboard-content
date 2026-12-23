@@ -163,6 +163,8 @@ statsCount: 0
 
 ## Introduction: Why Natural Language Query Matters in Modern Analytics
 
+**A natural language querying tool lets people ask questions of business data in everyday language and returns a number, table or chart. It translates the question into a database query, runs it and shows the result, so business users can get answers without writing SQL.**
+
 A head of sales asks why the European win rate dropped last quarter, and which segments were hit hardest. It is a reasonable question with a findable answer, and in most companies it takes two days: an analyst writes SQL against CRM and billing, builds the visuals, and books a meeting. By the time it lands, the window to act on it has closed.
 
 The delay is not caused by the analysis being hard. It is caused by the question having to travel through a person who is not the person asking it.

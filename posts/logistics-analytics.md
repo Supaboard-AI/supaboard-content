@@ -9,9 +9,9 @@ category: data
 tags:
   - SaaS
 publishedAt: '2026-01-05'
-updatedAt: '2026-08-28'
-readMinutes: 12
-readLabel: 12 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 13
+readLabel: 13 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -46,6 +46,8 @@ sections:
     heading: Why Traditional Analytics Approaches Fall Short
   - id: content-6
     heading: What to Look for in a Logistics Analytics Platform
+  - id: content-12
+    heading: How does ThoughtSpot help supply chain managers?
   - id: content-7
     heading: Frequently Asked Questions
   - id: content-8
@@ -349,6 +351,22 @@ Effective logistics analytics starts with **decisions, not dashboards**. The goa
     
 
 [**McKinsey-style insight:**](https://www.mckinsey.com/capabilities/quantumblack/our-insights/catch-them-if-you-can-how-leaders-in-data-and-analytics-have-pulled-ahead) Organizations that embed advanced analytics into core operations can improve logistics efficiency, reduce disruption impact, and build more resilient, faster-responding supply chains
+
+<!-- section:content-12 -->
+
+## How does ThoughtSpot help supply chain managers?
+
+**ThoughtSpot lets supply chain teams ask questions across warehouse, transport and ERP data and get an explanation of what changed. It suits companies that already have that data modelled in a cloud warehouse.**
+
+Its [supply chain page](https://www.thoughtspot.com/solutions/supply-chain-analytics) gives the example of asking why on-time in-full delivery dropped and being shown the carriers, lanes and SKUs behind the misses. It lists native connections to Manhattan, Blue Yonder and Kinaxis, and row-level security by region, site or customer.
+
+Compare it with the alternatives by what you need to happen:
+
+- **To plan routes or replenishment,** use a transport or planning system. An analytics tool explains performance and does not dispatch trucks.
+- **To explore data a central team has modelled,** ThoughtSpot fits well.
+- **To ask questions of an operational database without a modelling project,** look at a tool that reads the database directly. [Supaboard and ThoughtSpot](/compare/thoughtspot) differ most on this point.
+
+Test any of them with a real miss from last month. Ask why it happened, and compare the answer with what your team already found.
 
 <!-- section:content-7 -->
 

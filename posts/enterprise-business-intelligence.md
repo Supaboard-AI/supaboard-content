@@ -134,6 +134,8 @@ statsCount: 1
 
 ## Introduction
 
+**Enterprise business intelligence is the set of systems, shared metric definitions and access rules a large organization uses to report on and analyze data across departments. Departmental BI serves one team. Enterprise BI has to give finance, sales and operations the same number for the same metric.**
+
 **Enterprise business intelligence** once meant dashboards, static reports, and long waits for answers. That model still works for basic reporting, but it is no longer enough for large organizations operating in fast-moving environments with fragmented systems and constant pressure to make faster decisions.
 
 In 2026, the biggest shift in enterprise BI is not just better charts. The real transformation is the move from static reporting toward AI-assisted analysis, natural language access, smarter semantic models, and proactive decision support.

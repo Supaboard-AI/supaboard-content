@@ -10,9 +10,9 @@ category: company
 tags:
   - Building Supaboard
 publishedAt: '2026-05-22'
-updatedAt: '2026-08-28'
-readMinutes: 8
-readLabel: 8 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 10
+readLabel: 10 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -41,6 +41,10 @@ sections:
     heading: >-
       What separates a real single source of truth from a tool that claims to be
       one?
+  - id: content-9
+    heading: >-
+      Example: how can a hotel commercial team get answers without building
+      dashboards?
   - id: content-7
     heading: What Supaboard Does When There Is No Data Team
   - id: content-8
@@ -260,6 +264,24 @@ Four features, and the second is where most tools quietly fail.
 **Role-based permissions.** Leadership needs the summary; operations needs to drill in; neither needs everything. Scoping access per role is also what makes the whole thing safe to open up — Legend EHR scoped analytics per location so the people closest to an operation could answer their own questions.
 
 **Version history and audit trails.** When a number changes, someone will ask why. Without a record of definition changes, the honest answer is that nobody knows.
+
+<!-- section:content-9 -->
+
+## Example: how can a hotel commercial team get answers without building dashboards?
+
+**Put reservations, rates and cancellations in one database, agree what each metric means, then ask questions of it directly. A commercial team rarely needs a new dashboard for each question. It needs a quick, checkable answer before the pricing meeting.**
+
+Take a Monday question: "Why is next month's revenue behind last year?" The answer usually sits in three numbers.
+
+| Metric | Calculation | What a drop means |
+|---|---|---|
+| Occupancy | Rooms sold divided by rooms available | Fewer bookings |
+| Average daily rate (ADR) | Room revenue divided by rooms sold | Lower prices, or a cheaper mix |
+| Revenue per available room (RevPAR) | Room revenue divided by rooms available | The two combined |
+
+If occupancy is level and ADR is down, the next question is which channel or room type caused it. With an [AI Analyst](/product/ask-analysts), that is a follow-up in the same conversation, with the SQL available to check.
+
+Two cautions. Decide whether complimentary and out-of-order rooms count before comparing anything, because that changes both occupancy and RevPAR. And if your main need is benchmarking against nearby hotels, look at a hospitality product. [Amadeus Advisor](https://amadeus.com/en/hospitality/products/advisor), for example, takes natural-language questions and ranks you against a competitive set. A general analytics tool only knows your own data.
 
 <!-- section:content-7 -->
 

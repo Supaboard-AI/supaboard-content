@@ -9,9 +9,9 @@ category: product
 tags:
   - Comparison
 publishedAt: '2026-01-20'
-updatedAt: '2026-08-28'
-readMinutes: 11
-readLabel: 11 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 13
+readLabel: 13 Min Read
 author:
   name: Subhrajyoti Modak
   title: Co-Founder & CTO
@@ -40,6 +40,8 @@ sections:
     heading: 'Best Looker Alternatives in 2026: Top BI Tools Comparison'
   - id: content-5
     heading: How to Choose the Best Looker Alternative in 2026
+  - id: content-8
+    heading: What does Looker offer for permissions and scheduled reports?
   - id: content-6
     heading: Frequently Asked Questions
   - id: content-7
@@ -451,6 +453,23 @@ Selecting the right **Looker replacement** comes down to matching the tool to yo
 -   Robust governance, security, and **embedded analytics** support
     
 -   Smooth migration path from existing BI systems
+
+<!-- section:content-8 -->
+
+## What does Looker offer for permissions and scheduled reports?
+
+**Looker is strong on both. Roles control what each person can do and which data they can reach, and Looks or dashboards can be delivered on a schedule. If governed access is your main requirement, compare alternatives against this list before you leave.**
+
+| Need | What Looker provides |
+|---|---|
+| Role-based access | A role combines [a permission set and a model set](https://docs.cloud.google.com/looker/docs/admin-panel-users-roles) |
+| Content access | View or edit rights on [folders](https://docs.cloud.google.com/looker/docs/access-control-and-permission-management) |
+| Row-level limits | Access filters tied to each user |
+| Scheduled dashboards | PDF, PNG or CSV files [sent on a schedule](https://docs.cloud.google.com/looker/docs/scheduling-and-sending-dashboards) or when data updates |
+| Destinations | Email, webhook, Amazon S3, SFTP and connected apps such as Slack |
+| Personal versions | A schedule can run as the recipient, so each person gets only their own data |
+
+The cost of that control is upkeep. Access rules live partly in LookML and partly in the admin panel, so someone has to maintain both. When you test an alternative, send one scheduled report to two people with different access and check that each sees only their own rows.
 
 <!-- section:content-6 -->
 

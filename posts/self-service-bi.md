@@ -9,9 +9,9 @@ category: data
 tags:
   - Business Intelligence
 publishedAt: '2026-03-17'
-updatedAt: '2026-08-28'
-readMinutes: 10
-readLabel: 10 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 11
+readLabel: 11 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -54,6 +54,8 @@ sections:
     heading: Best Self-Service BI Tools (2026)
   - id: content-11
     heading: What are the disadvantages of self-service BI?
+  - id: content-21
+    heading: What does Grow offer non-technical users?
   - id: content-5
     heading: Frequently Asked Questions
   - id: content-20
@@ -330,6 +332,21 @@ Three, and the first one is the reason self-service programmes usually stall.
 **Confident misreading.** Self-service removes the analyst from the loop, and the analyst was doing something other than writing SQL — they were noticing that the join dropped rows, that the date range spans a pricing change, that the segment is too small to conclude anything from. A business user with a fast tool and no statistical instinct can reach a wrong conclusion faster than they previously reached any conclusion.
 
 None of these are reasons to keep data gatekept. They are reasons the governance work has to happen alongside the access work rather than after it. The failure pattern is the same each time: the tool ships, adoption climbs, and nobody owns definitions until the first meeting where two numbers disagree in front of a customer.
+
+<!-- section:content-21 -->
+
+## What does Grow offer non-technical users?
+
+**Grow is a no-code BI platform from Epicor. For people who do not write SQL, its main features are ready-made connectors, point-and-click data preparation, shared dashboards and pricing without per-seat charges.**
+
+On its [product page](https://www.growdataplatform.ai/), Grow lists:
+
+- **Connectors:** ready-made ones for QuickBooks, HubSpot, Salesforce, Google Analytics and PostgreSQL, among others.
+- **Data preparation:** transforms with point-and-click tools.
+- **Dashboards:** built without code and shared across the company.
+- **Access:** unlimited users, with permissions you set.
+
+In a trial, watch the preparation step. Ask someone outside the data team to join two sources and build one chart with no help. If they stop at the join, the tool will still depend on whoever can do it. Also ask who owns a metric's definition once several people have built their own version, since unlimited users can produce unlimited versions of revenue.
 
 <!-- section:content-5 -->
 

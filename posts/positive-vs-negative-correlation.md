@@ -142,6 +142,8 @@ statsCount: 0
 
 ## Introduction
 
+**In a positive correlation, two variables move in the same direction: when one rises, the other tends to rise. In a negative correlation, they move in opposite directions: when one rises, the other tends to fall. Statistics courses also call these positive and negative association.**
+
 The world of statistics and investment strategies is a complex one, which requires a clear understanding of correlation dynamics. Fundamentally correlation is a measure of a relationship between two variables in a given environment. This concept is quite applicable in many areas, especially in statistics and finance. People often need to predict what is going to happen next, to decide how to invest money, and to learn about the behaviour of markets. There are [2 types of correlation](https://www.coursera.org/articles/types-of-correlations): positive and inverse (or negative) correlations . Each kind of correlation is a different type of relationship between variables.
 
 <!-- section:content-2 -->

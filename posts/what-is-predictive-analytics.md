@@ -128,6 +128,8 @@ statsCount: 0
 
 ## Introduction
 
+**Predictive analytics uses historical data to estimate what is likely to happen next. It works in four steps: collect past records, find the patterns that came before a known outcome, train a model on them, then score new records with it. Common uses include demand forecasting, churn risk and fraud detection.**
+
 In today’s digital economy, organizations generate more business data than ever before. From customer interactions and sales transactions to website behavior and operational metrics, information flows continuously. However, simply having access to large volumes of data does not automatically translate into better outcomes.
 
 What truly differentiates modern, high-performing businesses is their ability to leverage data not only to understand the past, but to anticipate future outcomes. This is where predictive analytics plays a critical role.

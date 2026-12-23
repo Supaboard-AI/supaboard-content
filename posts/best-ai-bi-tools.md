@@ -17,9 +17,9 @@ category: product
 tags:
   - Business Intelligence
 publishedAt: '2026-03-19'
-updatedAt: '2026-11-13'
-readMinutes: 19
-readLabel: 19 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 22
+readLabel: 22 Min Read
 author:
   name: Subhrajyoti Modak
   title: Co-Founder & CTO
@@ -56,6 +56,8 @@ sections:
     heading: 'Cloud, on-premise or hybrid: which deployment fits?'
   - id: content-9
     heading: What does it mean when a BI tool calls itself an agent?
+  - id: content-13
+    heading: How do conversational analytics tools compare?
   - id: content-4
     heading: Frequently Asked Questions
   - id: content-5
@@ -499,6 +501,34 @@ A conventional BI tool, including most that market themselves as AI-powered, map
 The reason this matters commercially is cost of curiosity. When a deep look costs four hours of an analyst's time, you only spend it on problems you already know are problems. When it costs two minutes, chasing a hunch becomes free — and most of the value in analytics is in the hunches nobody previously had budget to check.
 
 Treat any vendor's "agentic" claim as a testable one. Ask it a question whose answer requires two joins and a comparison, and watch whether it asks itself the follow-up.
+
+<!-- section:content-13 -->
+
+## How do conversational analytics tools compare?
+
+**ThoughtSpot, Tableau, Power BI, Looker and Qlik can all answer questions in plain language. They differ in what has to be ready first, and in whether the tool can only answer or can also change something.**
+
+| Tool | Conversational feature | What it needs or does |
+|---|---|---|
+| ThoughtSpot | [Spotter](https://www.thoughtspot.com/solutions/supply-chain-analytics) | Answers and explains changes on modelled data |
+| Tableau | Tableau Agent | Requires a Tableau+ plan, as noted above |
+| Power BI | [Copilot](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction) | Needs paid Fabric or Premium capacity |
+| Looker | [Conversational Analytics](https://docs.cloud.google.com/looker/docs/conversational-analytics-overview) | Queries Explores, so it relies on your LookML |
+| Qlik | [Qlik Answers](https://www.qlik.com/us/products/qlik-answers) | Combines analytics with documents and other unstructured content |
+
+### Sigma vs Power BI: which AI agents can take action?
+
+Sigma is the more direct of the two. Its agents can [write back to input tables and call your APIs](https://www.sigmacomputing.com/product/agents), with a person's approval if you want it. Microsoft splits the job. The [Fabric data agent](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent) only runs read queries, while write-back in Power BI goes through [translytical task flows](https://learn.microsoft.com/en-us/power-bi/create-reports/translytical-task-flow-overview) that someone builds into a report. In either case, ask who approves a change, where it is logged and how to undo it.
+
+We found no public count that compares how many people use Sigma with other BI tools. Vendor totals mix customers, users and downloads, so ask for references in your industry instead.
+
+### Looker vs Hashboard
+
+Check whether Hashboard is still open to you first. Hex [acquired it in April 2025](https://hex.tech/blog/welcoming-hashboard/) and said it would bring Hashboard's self-serve features into Hex, with the product staying live for existing customers for the foreseeable future. For a new purchase, the realistic comparison is Looker against [Hex](/compare/hex).
+
+### Credible vs Tableau and Power BI
+
+[Credible](https://www.credibledata.com/) is a different kind of product. It builds a data model in Malloy, an open-source language from the founders of Looker, and serves answers to people and AI agents from that model. Tableau and Power BI start from the report. Consider Credible if your team wants its definitions in files under version control, and Tableau or Power BI if most people need finished dashboards.
 
 <!-- section:content-4 -->
 

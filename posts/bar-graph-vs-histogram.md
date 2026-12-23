@@ -10,9 +10,9 @@ category: data
 tags:
   - Tech
 publishedAt: '2026-04-01'
-updatedAt: '2026-08-28'
-readMinutes: 12
-readLabel: 12 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 13
+readLabel: 13 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -43,6 +43,8 @@ sections:
     heading: Best Tools to Create Bar Graphs and Histograms
   - id: content-12
     heading: Which one is better for comparing data?
+  - id: content-15
+    heading: What can a column chart do?
   - id: content-8
     heading: Frequently Asked Questions
   - id: content-14
@@ -384,6 +386,22 @@ The question is worth answering directly because it is the most common way peopl
 Those questions are genuinely different, and the confusion usually starts with the question rather than the chart. "How do our order values compare?" is ambiguous: it could mean comparing average order value across segments (bar graph) or understanding the distribution of order values (histogram). Deciding which you meant resolves the chart choice immediately.
 
 One practical tell: if you can reorder the bars without losing meaning, you want a bar graph. If reordering them destroys the chart, it is a histogram and comparison was never the point.
+
+<!-- section:content-15 -->
+
+## What can a column chart do?
+
+**A column chart is a bar graph with vertical bars. It compares categories or shows change over a few time periods. Its main variations are clustered, stacked and 100% stacked, and each answers a different question.**
+
+| Type | Question it answers | Watch out for |
+|---|---|---|
+| Clustered | How do these groups compare, side by side? | More than three series gets crowded |
+| Stacked | What is the total, and what makes it up? | Only the bottom segment is easy to compare |
+| 100% stacked | How did the mix change? | It hides whether the total grew |
+
+[Google's guidance](https://support.google.com/docs/answer/9142824) is similar: use stacked columns for part-to-whole relationships, and the 100% version when the total is not important. [Microsoft's list](https://support.microsoft.com/en-us/excel/available-chart-types-in-office) adds 3-D columns, which are best avoided because perspective makes heights harder to read.
+
+A few features are worth using. Data labels help when there are only a few bars, a target line shows whether a result was good, and sorting by value makes the ranking obvious. Start the axis at zero, since a cut axis exaggerates small differences. If your category names are long, switch to horizontal bars.
 
 <!-- section:content-8 -->
 

@@ -143,6 +143,8 @@ statsCount: 0
 
 ## Introduction: Why Analytics Fails More Often Than It Succeeds
 
+**The four types of business analytics are descriptive (what happened), diagnostic (why it happened), predictive (what is likely to happen next) and prescriptive (what to do about it). Descriptive and predictive analytics differ in direction: one summarises past data, the other uses it to estimate the future. Prescriptive analytics turns that estimate into a recommended action.**
+
 We have seen it countless times: companies spend thousands on dashboards, BI tools, and analytics software, yet still make intuition-based decisions. Teams stare at numbers all day, but the insights rarely translate into action. Why? Because **they’re using the wrong type of analytics for the question at hand**.
 
 Data alone doesn’t make you smarter. Using the right kind of analytics in the right situation does. Some analytics tell you what happened, some explain why, some predict the future, and a few tell you exactly what action to take. Understanding the difference can save millions in wasted effort, lost opportunities, and avoidable mistakes.

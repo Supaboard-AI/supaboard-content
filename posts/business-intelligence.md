@@ -10,9 +10,9 @@ category: data
 tags:
   - Business Intelligence
 publishedAt: '2026-02-20'
-updatedAt: '2026-08-28'
-readMinutes: 9
-readLabel: 9 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 11
+readLabel: 11 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -33,6 +33,8 @@ sections:
     heading: Cloud BI vs Traditional BI
   - id: content-2
     heading: What Is Business Intelligence
+  - id: content-14
+    heading: Economic intelligence vs business intelligence
   - id: content-3
     heading: What Are Business Intelligence Tools
   - id: content-4
@@ -184,6 +186,20 @@ Business intelligence focuses on three core outcomes: transparency, accuracy, an
 -   Historical trend analysis
     
 -   Decision support dashboards
+
+<!-- section:content-14 -->
+
+## Economic intelligence vs business intelligence
+
+**Business intelligence analyses a company's own data to support its decisions. Economic intelligence gathers information about the outside world, such as markets, competitors and policy, usually on behalf of a government. The first looks inward and the second looks outward.**
+
+| | Business intelligence | Economic intelligence |
+|---|---|---|
+| Who uses it | Companies and their teams | Governments and public bodies |
+| Main sources | Sales, finance, product and customer records | Markets, trade, rivals, regulation |
+| Typical question | Why did margin fall last month? | Which industries are exposed to a new tariff? |
+
+A third term sits between them. [IE University's explanation](https://www.ie.edu/insights/articles/competitive-and-economic-intelligence/) is that the work is called economic intelligence when public services do it and competitive intelligence when companies do. It describes business intelligence as managing data and applying quantitative methods. Usage varies between countries, so check how a report defines the term before comparing sources.
 
 <!-- section:content-3 -->
 

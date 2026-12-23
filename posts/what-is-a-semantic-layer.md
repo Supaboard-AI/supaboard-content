@@ -10,9 +10,9 @@ category: engineering
 tags:
   - Tech
 publishedAt: '2026-06-16'
-updatedAt: '2026-11-13'
-readMinutes: 32
-readLabel: 32 Min Read
+updatedAt: '2026-12-23'
+readMinutes: 34
+readLabel: 34 Min Read
 author:
   name: Subhrajyoti Modak
   title: Co-Founder & CTO
@@ -363,6 +363,18 @@ A note on fairness before the tour. Every tool below is solving a real problem f
 **What it does not.** It is still maturing. Its own docs describe it as a work in progress, closer to a modeling language and open-source project than a turnkey enterprise platform, and it has no major named production adopters and a smaller ecosystem than the commercial layers. That is not a knock so much as an accurate status report.
 
 **Where it is going.** As a language and an idea, Malloy is influential well beyond its direct adoption, and its DNA shows up in how the broader category thinks about composable semantic models.
+
+### Omni: how its layered model works
+
+Omni is often described as a hybrid because analysts can define metrics while they explore, and the company can still govern them. [Omni's modeling documentation](https://docs.omni.co/modeling) describes three layers:
+
+- **Schema model:** mirrors the tables in the database.
+- **Shared model:** the governed definitions every new workbook starts from.
+- **Workbook model:** changes that exist only in one workbook.
+
+Each layer builds on the one below. When a workbook metric proves useful, it can be promoted to the shared model for everyone. Omni advises working in a workbook or a branch first, then promoting.
+
+This removes the wait before someone can test an idea. The risk is the same as with any promotion process: if nobody reviews what gets promoted, or nobody bothers to promote, definitions drift between workbooks. Our [Omni comparison](/compare/omni) covers how that differs from Supaboard.
 
 ### Supaboard (our approach)
 
