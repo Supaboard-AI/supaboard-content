@@ -449,7 +449,7 @@ Supaboard is the one AI agent that does the whole analyst job on your own databa
 
 Here is the honest closing thought, and it is also why I do not think this is a zero-sum fight. A mature Supaboard agent's accumulated rules and examples are an emergent semantic layer, authored by feedback rather than by engineers, which is why I believe most teams will end up with a governed layer whether or not they ever sat down to build one. The bet is not that we model better than Cube. It is that most organizations will never hand-build the Cube model, so the layer has to assemble itself from use. If your team has the engineers and the patience, build the authored layer and you will get correctness by construction. If you do not, the layer can still emerge, and that is the gap we exist to fill. Either way, the conclusion I opened with holds: the semantic layer is the new database, and in 2026 it stopped being optional.
 
-If you want to see the emergent-layer approach concretely, [docs.supaboard.ai/agents](https://docs.supaboard.ai/agents) walks through how rules, examples, memory and evals fit together. Pricing is per editor, viewers are free, and the price is published on the [pricing page](/pricing).
+If you want to see the emergent-layer approach concretely, [docs.supaboard.ai/agents](https://docs.supaboard.ai/agents/overview) walks through how rules, examples, memory and evals fit together. Pricing is per editor, viewers are free, and the price is published on the [pricing page](/pricing).
 
 <!-- section:content-8 -->
 

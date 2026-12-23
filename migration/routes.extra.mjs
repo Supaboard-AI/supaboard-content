@@ -8,25 +8,29 @@
 /**
  * The eight competitor pages under the /comparison system.
  *
- * Five of the eight used to point at a /compare/<vendor> page that has since
- * been retired. They go straight to the hub instead: a 301 into a 301 loses
+ * Two of the eight name a vendor whose /compare/<vendor> page was
+ * retired. They go straight to the hub instead: a 301 into a 301 loses
  * PageRank at every hop, and the generator refuses to emit one anyway.
  *
- * `""` means the hub. Only the four surviving head-to-heads name a vendor.
+ * `""` means the hub. Basedash, Qlik and Domo have pages again since the
+ * /compare rebuild, so they name theirs.
  */
 export const COMPARISON_COMPETITORS = [
   ["supaboard-vs-thoughtspot", "thoughtspot"],
   ["supaboard-vs-metabase", "metabase"],
   ["supaboard-vs-power-bi", "power-bi"],
-  ["supaboard-vs-basedash", ""],
-  ["supaboard-vs-qlik-business-intelligence", ""],
-  ["supaboard-vs-domo", ""],
+  ["supaboard-vs-basedash", "basedash"],
+  ["supaboard-vs-qlik-business-intelligence", "qlik"],
+  ["supaboard-vs-domo", "domo"],
   ["supaboard-vs-apache-superset", ""],
   ["supaboard-vs-tableau", ""],
 ];
 
 /**
- * The ten /compare/<vendor> pages retired in the August 2026 consolidation.
+ * The /compare/<vendor> pages retired in the August 2026 consolidation and
+ * not since rebuilt. Ten were retired; Domo, Basedash, QuickSight and Qlik are
+ * live again. Listing a live page here redirects it away, so remove a vendor
+ * when its page returns.
  *
  * Each was one of two things: a page whose competitor column was entirely "not
  * verified" because the vendor blocks automated access, or a head-to-head
@@ -38,14 +42,10 @@ export const COMPARISON_COMPETITORS = [
  */
 export const RETIRED_COMPARISONS = [
   "tableau",
-  "domo",
   "oracle-analytics",
   "sas-viya",
   "alteryx",
   "apache-superset",
-  "basedash",
-  "amazon-quicksight",
-  "qlik",
   "sisense",
 ];
 
@@ -91,6 +91,8 @@ export const NAMED_REDIRECTS = [
    "/blog/best-ai-bi-tools"],
   ["/blog/is-ai-bi-just-text-to-sql-the-honest-difference-(with-examples)",
    "/blog/is-ai-bi-just-text-to-sql"],
+  ["/blog/explainable-ai-(xai)-in-analytics-building-trust-in-business-intelligence",
+   "/blog/ai-analytics-governance"],
 ];
 
 /**

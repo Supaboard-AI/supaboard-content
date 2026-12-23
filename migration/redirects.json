@@ -141,6 +141,11 @@
       "why": "renamed"
     },
     {
+      "source": "/blog/explainable-ai-(xai)-in-analytics-building-trust-in-business-intelligence",
+      "destination": "/blog/ai-analytics-governance",
+      "why": "named in brief"
+    },
+    {
       "source": "/blog/explainable-ai-xai-in-analytics-building-trust-in-business-intelligence",
       "destination": "/blog/ai-analytics-governance",
       "why": "merged"
@@ -327,12 +332,12 @@
     },
     {
       "source": "/blog/supaboard-vs-amazon-quicksight-the-new-bi-battle",
-      "destination": "/compare",
+      "destination": "/compare/amazon-quicksight",
       "why": "merged"
     },
     {
       "source": "/blog/supaboard-vs-domo-smarter-business-intelligence-redefined-for-today-s-times",
-      "destination": "/compare",
+      "destination": "/compare/domo",
       "why": "merged"
     },
     {
@@ -521,32 +526,12 @@
       "why": "named in brief"
     },
     {
-      "source": "/compare/amazon-quicksight",
-      "destination": "/compare",
-      "why": "named in brief"
-    },
-    {
       "source": "/compare/apache-superset",
       "destination": "/compare",
       "why": "named in brief"
     },
     {
-      "source": "/compare/basedash",
-      "destination": "/compare",
-      "why": "named in brief"
-    },
-    {
-      "source": "/compare/domo",
-      "destination": "/compare",
-      "why": "named in brief"
-    },
-    {
       "source": "/compare/oracle-analytics",
-      "destination": "/compare",
-      "why": "named in brief"
-    },
-    {
-      "source": "/compare/qlik",
       "destination": "/compare",
       "why": "named in brief"
     },
@@ -602,12 +587,12 @@
     },
     {
       "source": "/comparison/supaboard-vs-basedash",
-      "destination": "/compare",
+      "destination": "/compare/basedash",
       "why": "comparison system consolidated"
     },
     {
       "source": "/comparison/supaboard-vs-domo",
-      "destination": "/compare",
+      "destination": "/compare/domo",
       "why": "comparison system consolidated"
     },
     {
@@ -622,7 +607,7 @@
     },
     {
       "source": "/comparison/supaboard-vs-qlik-business-intelligence",
-      "destination": "/compare",
+      "destination": "/compare/qlik",
       "why": "comparison system consolidated"
     },
     {
@@ -656,18 +641,43 @@
       "why": "article misfiled under /comparison"
     },
     {
+      "source": "/series/ai-powered-business-dashboards-transforming-data-into-visual-stories",
+      "destination": "/blog/bi-dashboards",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/conversational-ai-for-business-simplifying-data-insights-with-natural-language-queries",
+      "destination": "/blog/natural-language-query-analytics",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/decision-making-dashboards-why-managers-need-a-data-cockpit",
+      "destination": "/blog/bi-dashboards",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/escape-the-data-trap-how-ai-data-automation-unifies-your-business",
+      "destination": "/blog/data-connectivity",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/from-spreadsheet-hell-to-dashboard-heaven-boost-business-accuracy-and-speed",
+      "destination": "/blog/analytics-without-a-data-team",
+      "why": "article misfiled under /series"
+    },
+    {
       "source": "/series/supaboard-vs-apache-superset",
       "destination": "/compare",
       "why": "series system consolidated (flattened, was chaining via /comparison)"
     },
     {
       "source": "/series/supaboard-vs-basedash",
-      "destination": "/compare",
+      "destination": "/compare/basedash",
       "why": "series system consolidated (flattened, was chaining via /comparison)"
     },
     {
       "source": "/series/supaboard-vs-domo",
-      "destination": "/compare",
+      "destination": "/compare/domo",
       "why": "series system consolidated (flattened, was chaining via /comparison)"
     },
     {
@@ -682,7 +692,7 @@
     },
     {
       "source": "/series/supaboard-vs-qlik-business-intelligence",
-      "destination": "/compare",
+      "destination": "/compare/qlik",
       "why": "series system consolidated (flattened, was chaining via /comparison)"
     },
     {
@@ -694,6 +704,26 @@
       "source": "/series/supaboard-vs-thoughtspot",
       "destination": "/compare/thoughtspot",
       "why": "series system consolidated (flattened, was chaining via /comparison)"
+    },
+    {
+      "source": "/series/sustaining-success-advanced-ai-data-management-tips",
+      "destination": "/blog/data-connectivity",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/the-death-of-the-data-request-ticket-how-self-service-bi-empowers-faster-decisions",
+      "destination": "/blog/self-service-bi",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/turning-insights-into-impact-actionable-recommendations",
+      "destination": "/blog/bi-dashboards",
+      "why": "article misfiled under /series"
+    },
+    {
+      "source": "/series/why-waiting-for-data-is-costing-your-business-money",
+      "destination": "/blog/analytics-without-a-data-team",
+      "why": "article misfiled under /series"
     }
   ],
   "gone": [

@@ -77,6 +77,8 @@ for (const [slug, competitor] of COMPARISON_COMPETITORS) {
 }
 for (const [slug, destination] of COMPARISON_ARTICLES) {
   redirects.push({ source: `/comparison/${slug}`, destination, why: "article misfiled under /comparison" });
+  // Google also knows these under the older /series/* path, which 404'd.
+  redirects.push({ source: `/series/${slug}`, destination, why: "article misfiled under /series" });
 }
 for (const [source, destination] of NAMED_REDIRECTS) {
   redirects.push({ source, destination, why: "named in brief" });
