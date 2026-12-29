@@ -12,7 +12,7 @@ tags:
   - AI
   - SQL
 publishedAt: '2026-12-23'
-updatedAt: '2026-12-23'
+updatedAt: '2026-12-29'
 readMinutes: 11
 readLabel: 11 Min Read
 author:
@@ -125,9 +125,7 @@ faq:
     a: >-
       Yes, for live questions. Helpdesk AI works inside the helpdesk, and an
       analytics tool can read a helpdesk through an MCP server if one is
-      available for your account. That suits lookups and short summaries. For
-      trends over months, joins to billing data, dashboards and alerts, put the
-      tickets in a database or warehouse first.
+      available for your account. That suits lookups and short summaries. For trends over months, joins to billing data, dashboards and alerts, you need a stored copy of the tickets. That can sit in your own database, or in storage the analytics tool fills on a schedule.
   - q: Why do ticket themes change every time I ask an AI for the top issues?
     a: >-
       Because the model invents a new set of categories on each run. Two runs
@@ -359,7 +357,7 @@ Supaboard belongs in the fourth group. Supaboard is the one AI agent that does t
 How your support data is connected decides what you can do with it:
 
 - **Tickets in your database or warehouse:** answers, dashboards, reports, the weekly review and alerts.
-- **A support tool connected through MCP:** live answers only. Dashboards and alerts need the tickets in a database or warehouse.
+- **A support tool connected through MCP:** live answers when you ask. For dashboards and alerts, set up a [process](https://docs.supaboard.ai/connections/processes) that copies the tickets into your Supaboard workspace storage on a schedule. The helpdesk's MCP server has to offer a read-only tool that returns them.
 
 MCP is an open standard that lets AI tools read other software. The helpdesk has to offer a server, and there can be limits. Intercom's [MCP server](https://developers.intercom.com/docs/guides/mcp), for instance, was available only to workspaces hosted in the US and EU as of December 2026. The [connection guide](/works-with-your-tools) shows what runs on each kind of source.
 
@@ -383,7 +381,7 @@ Write ten questions whose answers you already know, using a closed period such a
 
 ### Can I ask questions of Zendesk or Intercom data without a warehouse?
 
-Yes, for live questions. Helpdesk AI works inside the helpdesk, and an analytics tool can read a helpdesk through an MCP server if one is available for your account. That suits lookups and short summaries. For trends over months, joins to billing data, dashboards and alerts, put the tickets in a database or warehouse first.
+Yes, for live questions. Helpdesk AI works inside the helpdesk, and an analytics tool can read a helpdesk through an MCP server if one is available for your account. That suits lookups and short summaries. For trends over months, joins to billing data, dashboards and alerts, you need a stored copy of the tickets. That can sit in your own database, or in storage the analytics tool fills on a schedule.
 
 ### Why do ticket themes change every time I ask an AI for the top issues?
 
