@@ -1,7 +1,7 @@
 ---
 slug: spend-analytics
 status: published
-title: 'Spend Analytics: Tools, Use Cases and Best Practices'
+title: 'Spend Analysis and Spend Analytics: Tools, Steps, Examples'
 description: >-
   Spend analytics turns scattered procurement data into savings you can act on,
   and the use cases that reliably pay back before all the others do.

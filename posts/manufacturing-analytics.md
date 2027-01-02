@@ -1,7 +1,7 @@
 ---
 slug: manufacturing-analytics
 status: published
-title: 'Manufacturing Analytics: Why It Matters More Than Ever in 2026'
+title: 'Manufacturing Analytics: Use Cases and Where It Pays Back'
 description: >-
   Manufacturing analytics joins machine telemetry to commercial outcomes. Where
   predictive maintenance pays back, and where it quietly does not at all.

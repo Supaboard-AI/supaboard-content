@@ -1,7 +1,7 @@
 ---
 slug: what-is-a-semantic-layer
 status: published
-title: What Is a Semantic Layer? The 2026 Field Guide
+title: 'What Is a Semantic Layer? A Field Guide for AI Analytics'
 description: >-
   A founder's field guide to the semantic layer in 2026: what it is, why AI
   agents fail without one, and how dbt, Cube, AtScale, Looker, and Malloy
@@ -189,7 +189,7 @@ statsCount: 0
 
 **TLDR:** A semantic layer is the governed body of business meaning, the metrics, entities, relationships, and verified logic, that sits between raw data and the people or AI agents querying it, so every question is answered from shared definitions instead of guesswork. For a decade it was a quiet convenience inside BI tools. In 2026 it became load-bearing infrastructure, because AI agents amplify the cost of an undefined metric: a dashboard with a wrong number gets caught in review, but an agent confidently citing the same number ships it straight into a decision. This guide defines the layer precisely, traces its history from LookML to the agentic era, maps the 2026 vendors (dbt, now Fivetran + dbt Labs; Cube; AtScale; Looker; Malloy; and our own approach at Supaboard), separates real semantic layers from prompt wrappers, and gives you a seven-question framework to choose one. The category is crowded, and we are one player in it, not the only answer.
 
-### When a semantic layer is the right choice, and when it is not
+## When a semantic layer is the right choice, and when it is not
 
 A semantic layer written up front is the right choice when a data team exists to maintain it, or when enterprise procurement mandates one. If you have neither, the definitions can still be captured as people use the system. Supaboard learns your definitions from corrections instead of needing a modelling project first: a thumbs-down becomes a rule, and approved SQL becomes a verified example.
 

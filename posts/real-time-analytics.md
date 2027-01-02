@@ -1,7 +1,7 @@
 ---
 slug: real-time-analytics
 status: published
-title: What Is a Real-Time Analytics Platform? Complete Guide (2026)
+title: 'What Is a Real-Time Analytics Platform? When You Need One'
 description: >-
   Real-time analytics narrows the gap between what happens and what you know.
   How it differs from business activity monitoring, and when to buy.
@@ -144,7 +144,7 @@ tldr:
     Business activity monitoring watches processes; real-time analytics answers
     questions.
   - 'Both depend on knowing what normal is, which is a metric definition.'
-statsCount: 0
+statsCount: 1
 ---
 
 <!-- section:content-1 -->

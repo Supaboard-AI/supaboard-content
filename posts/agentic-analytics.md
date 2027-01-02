@@ -1,17 +1,18 @@
 ---
 slug: agentic-analytics
 status: published
-title: 'Agentic Analytics vs Traditional BI: What Changes'
+title: 'Agentic Analytics: What It Is and How It Differs From BI'
 description: >-
-  Traditional BI tells you what happened. Agentic analytics runs the
-  investigation. How the two differ, and three demo tests that separate them.
+  Agentic analytics is AI that runs the whole investigation, not one query. See
+  it next to traditional BI, with one worked question and three tests for a
+  demo.
 category: product
 tags:
   - Business Intelligence
 publishedAt: '2026-04-20'
-updatedAt: '2026-08-28'
-readMinutes: 11
-readLabel: 11 Min Read
+updatedAt: '2027-01-02'
+readMinutes: 7
+readLabel: 7 Min Read
 author:
   name: Deepak Singh
   title: SEO & Content Writer
@@ -27,102 +28,107 @@ ogImage: >-
   https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/5d57c3f8ecca9d00.png
 sections:
   - id: content-1
-    heading: Agentic Analytics vs. Traditional BI Tools
+    heading: What is agentic analytics?
   - id: content-2
-    heading: What Traditional BI Solves (and Where It Slows You Down)
+    heading: 'Agentic analytics vs traditional BI: what is different?'
   - id: content-3
-    heading: What Teams Are Actually Saying About BI Tools
-  - id: content-14
-    heading: The Pattern Behind the Frustration
-  - id: content-15
-    heading: What Changes with Agentic Analytics
-  - id: content-16
-    heading: 'From Insights to Actions: The Real Difference'
-  - id: content-17
-    heading: The Hidden Cost of Delayed Decisions
+    heading: What does it look like with a real question?
   - id: content-4
-    heading: Why Most Teams Are Moving Toward a Hybrid Approach
-  - id: content-18
-    heading: Where Analytics Is Headed Next
-  - id: content-19
-    heading: What This Means for Teams and Organizations
-  - id: content-20
-    heading: Bridging the Gap Between BI and Agentic Analytics
-  - id: content-12
-    heading: 'Which BI tools are genuinely AI-native, and which added AI later?'
-  - id: content-13
-    heading: Frequently Asked Questions
-  - id: content-21
-    heading: Final Thoughts
+    heading: How far along is it?
+  - id: content-5
+    heading: What has to be in place first?
+  - id: content-6
+    heading: How can you tell a real one in a demo?
+  - id: content-7
+    heading: Which platforms offer agentic analytics?
+  - id: content-8
+    heading: When is traditional BI still the better choice?
+  - id: content-9
+    heading: Frequently asked questions
 featured:
   choice: null
   trending: null
 related:
+  - what-is-a-data-agent
   - is-ai-bi-just-text-to-sql
-  - data-visualization-tools
 faq:
   - q: What is agentic analytics?
     a: >-
-      Agentic analytics describes a system that carries out a multi-step
-      investigation rather than answering a single question. It decomposes what
-      you asked, runs several queries, checks the results against each other,
-      notices when one answer implies a further question, and follows it.
-      Conventional business intelligence stops at the first result and leaves
-      the follow-up to you.
-  - q: How is agentic analytics different from a chatbot on a dashboard?
+      Agentic analytics is data analysis carried out by an AI agent over several
+      steps. It breaks your question down, runs several queries, checks the
+      results against each other and follows up when one answer raises another
+      question. Traditional business intelligence stops at the first result and
+      leaves the follow-up to you.
+  - q: How is agentic analytics different from traditional BI?
     a: >-
-      A chat interface layered onto existing dashboards translates your question
-      into the queries someone already built. An agentic system treats every
-      question the same way, whether or not anyone anticipated it. The practical
-      test is a why-question: retrofitted assistants answer what happened and
-      stop, because multi-step investigation was never in the architecture.
-  - q: How can I tell whether a tool is genuinely AI-native?
+      Traditional BI shows prepared dashboards, so it answers the questions
+      their author expected. Agentic analytics starts from your question and
+      works out the steps itself, including ones you did not ask for. You see
+      the difference on "why" questions. BI shows that a number fell, and an
+      agent looks for the cause and shows its queries.
+  - q: Is agentic analytics the same as a chatbot on a dashboard?
     a: >-
-      Three demo tests separate them. Ask a question the existing dashboards do
-      not cover. Ask why something changed rather than what changed. Then change
-      a metric definition and see whether it propagates everywhere immediately
-      or leaves you editing dashboards for a week. Vendors claiming AI-native
-      rarely survive all three.
+      No. A chat box on a dashboard usually turns your words into a filter or a
+      query on data that somebody prepared. An agentic system can leave that
+      data, run several queries in a row and change its plan after each result.
+      Ask a "why" question in the demo, and count the steps it shows you.
   - q: Does agentic analytics replace dashboards?
     a: >-
-      No. Dashboards remain good at one thing: a small, stable set of numbers a
-      team watches continuously. What changes is that they stop being the answer
-      to every possible question. Agentic analytics removes the incentive to
-      build a permanent view for every recurring question, which is what causes
-      dashboard sprawl.
-  - q: What does agentic analytics need to work properly?
+      No. Dashboards are good at a small, steady set of numbers that a team
+      watches all the time. What changes is the long list of dashboards built
+      for one question and opened twice. Those questions can go to the agent,
+      and you keep the few dashboards that people really look at every day.
+  - q: What does agentic analytics need to work well?
     a: >-
-      Governed metric definitions. An agent that resolves your question against
-      raw column names is guessing, and it will guess fluently and confidently.
-      A semantic layer supplies the business meaning the agent cannot infer from
-      schema alone, which is the difference between an answer you can act on and
-      one you have to verify.
+      Written definitions come first, because an agent that reads raw column
+      names is guessing at their meaning. After that it needs read-only access
+      to the systems behind the question, permissions that match your own, and
+      about ten questions with known answers. Those let you measure how often it
+      is right before others rely on it.
   - q: Is agentic analytics suitable for a small team?
     a: >-
-      It suits small teams particularly well, because the constraint agentic
-      analytics removes is analyst time. A company with no dedicated data staff
-      gains the most from a system that runs an investigation unaided. Larger
-      organisations often gain more from the governance layer than from the
-      autonomy itself.
+      Yes, often more than for a large one. A company with no analyst gains the
+      most when software can run an investigation by itself. Start with one
+      database, ten definitions and one person who reads the wrong answers.
+      Larger companies usually spend more of the effort on permissions and on
+      agreeing what each metric means.
 source:
   url: 'https://supaboard.ai/blog/agentic-analytics-vs-traditional-bi-tools'
   migratedAt: '2026-07-29'
 absorbed:
   - 'https://supaboard.ai/blog/ai-native-business-intelligence-tools'
 internalLinks:
-  - ai-data-analyst
-  - data-visualization-tools
+  - what-is-a-data-agent
+  - data-agent-tools
   - is-ai-bi-just-text-to-sql
+  - best-ai-bi-tools
+  - ai-data-analyst
 citations:
-  - claim: Reference on tableau from Wikipedia
-    source: Wikipedia
-    url: 'https://en.wikipedia.org/wiki/Tableau_Software'
-  - claim: Reference on gartner from Gartner
-    source: Gartner
-    url: 'https://www.gartner.com/en/documents/7367030'
-  - claim: Large language models are the substrate agentic analytics is built on
-    source: IBM
-    url: 'https://www.ibm.com/think/topics/large-language-models'
+  - claim: >-
+      A Survey of Data Agents defines six levels, L0 to L5, and places most
+      current systems at L1 or L2
+    source: 'Zhu et al., arXiv'
+    url: 'https://arxiv.org/abs/2510.23587'
+  - claim: >-
+      The Fabric data agent is read-only, takes up to five sources and returns
+      at most 25 rows and 25 columns
+    source: Microsoft Learn
+    url: 'https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent'
+  - claim: Genie includes 150 DBUs of free LLM usage per named user per month
+    source: Databricks
+    url: 'https://www.databricks.com/product/pricing/genie'
+  - claim: ThoughtSpot Essentials is $25 and Pro is $50 per user per month
+    source: ThoughtSpot
+    url: 'https://www.thoughtspot.com/pricing'
+  - claim: 'Supaboard is free, then $19, $99 or $249 per editor per month'
+    source: Supaboard
+    url: 'https://supaboard.ai/pricing'
+  - claim: The best BIRD entry scores 83.62% and people score 92.96%
+    source: BIRD-bench
+    url: 'https://bird-bench.github.io/'
+  - claim: An F2 capacity is $262.80 per month pay-as-you-go
+    source: Microsoft Azure
+    url: 'https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/'
 pillar: trustworthy-ai
 cluster: ai-bi
 targetQuery: agentic analytics
@@ -131,181 +137,153 @@ audience: both
 funnel: tofu
 tldr:
   - >-
-    Agentic analytics decomposes a question into several queries instead of
-    answering one.
+    Agentic analytics splits a question into steps, runs them and checks the
+    results, where BI shows one prepared view.
   - >-
-    The difference shows on why-questions, which require investigation rather
-    than retrieval.
-  - Test the claim by asking something requiring two joins and a comparison.
-statsCount: 0
+    The difference shows on why-questions, because those need an investigation
+    and not a lookup.
+  - Dashboards stay useful for the few numbers that people watch every day.
+  - Three demo tests tell you whether a tool really works this way.
+statsCount: 5
 ---
 
 <!-- section:content-1 -->
 
-## Agentic Analytics vs. Traditional BI Tools
+## What is agentic analytics?
 
-**Agentic analytics vs. traditional BI tools** comes down to one key difference: traditional BI helps you understand past performance, while agentic analytics helps you decide and act on what should happen next.
+**Agentic analytics is data analysis where an AI agent runs the whole investigation. You give it a question or a goal. It splits that into steps, writes and runs the queries, compares the results, follows up on what it finds and reports back. Traditional BI shows you a view somebody prepared and leaves those steps to you.**
 
-Traditional BI tools like [Tableau](https://en.wikipedia.org/wiki/Tableau_Software) and [Power BI](https://en.wikipedia.org/wiki/Microsoft_Power_BI) are designed for dashboards, reporting, and data exploration. They make it easier to track metrics and visualize performance, but they still rely on users to interpret insights and take action manually, which often slows down decision-making in fast-moving environments.
+The word "agentic" only means that the software decides the next step. In practice that is one plain difference. A dashboard tells you that sales fell. An agent goes and finds out which region, which product and which week.
 
-Agentic analytics takes a different approach. It uses AI-driven systems to continuously monitor data, detect changes, identify causes, and recommend or even trigger, actions based on defined goals. Instead of waiting for someone to analyze a dashboard, the system actively supports decision-making as data changes.
-
-in practice, this means a [BI dashboard](/blog/bi-dashboards) might show that revenue dropped, while an agentic system can explain why it dropped, highlight affected segments, and suggest what to do next without requiring manual investigation. Industry analysts like [Gartner](https://www.gartner.com/en/documents/7367030) describe this shift as a move toward decision intelligence, where systems don’t just report insights but actively help drive outcomes.
+The software that does this is called a data agent. We explain the kinds and levels in [what is a data agent](/blog/what-is-a-data-agent).
 
 <!-- section:content-2 -->
 
-## What Traditional BI Solves (and Where It Slows You Down)
+## Agentic analytics vs traditional BI: what is different?
 
-[Traditional BI](/blog/self-service-bi) was built for a world where visibility was the main challenge, and in many ways, it solved that problem really well. Teams can now centralize data, standardize metrics, and create dashboards that bring clarity across departments, which was a major step forward compared to fragmented spreadsheets and disconnected systems.
+| | Traditional BI | Agentic analytics |
+| --- | --- | --- |
+| You start with | A dashboard somebody built | A question or a goal |
+| Questions it can answer | The ones its author expected | Any question the data can answer |
+| "Why did it change?" | You click, filter and think | The agent runs the checks and tells you |
+| A new question | A request to the data team | A follow-up in the same chat |
+| Who starts the work | You open the report | You, a schedule, or a number that crosses a line |
+| Main risk | Nobody opens it | A confident wrong answer |
+| What keeps it honest | A modeled, tested dataset | Written definitions, visible SQL and test questions |
+| Cost grows with | Seats, and hours of the data team | Seats, or credits and tokens |
 
-But when you look at how this plays out in real workflows, the limitations start to show up. Data is collected, cleaned, stored, visualized, and then finally analyzed by someone who understands the context. Each step adds value, but also introduces delay, especially when decisions depend on multiple people interpreting the same information.
-
-From what we hear on demo calls, the issue isn’t that dashboards are missing, it’s that they don’t close the loop. A dashboard might show that conversions dropped or revenue dipped, but it won’t explain why it happened or what action should be taken next. That responsibility still sits entirely with the team.
+Neither column is better at everything. A number you look at every morning should sit in the same place every morning. That is a dashboard.
 
 <!-- section:content-3 -->
 
-## What Teams Are Actually Saying About BI Tools
+## What does it look like with a real question?
 
-When you step outside product pages and look at real user conversations, the tone is quite revealing. Many teams say they’ve built dozens of dashboards, but only a handful are actively used in decision-making. The rest become reference points rather than drivers of action.
+Take a question from a Monday meeting: "Why was revenue lower last week?"
 
-Another pattern that shows up often is the dependency on analysts. Even in organizations that promote [self-service BI](/blog/best-ai-bi-tools), business users frequently need help interpreting data or validating what they’re seeing. This creates bottlenecks, especially in fast-moving environments where waiting even a few hours can impact outcomes.
+**With a BI tool,** you open the sales dashboard and see that revenue is down. You filter by region, and the north is red. The dashboard has no view by product and region together. So you write to an analyst. The answer comes on Wednesday, and the meeting was on Monday.
 
-These conversations highlight something important, the problem is no longer access to data, but the gap between insight and action. That’s exactly the gap agentic analytics is trying to solve.
+**With an agent,** the same question runs as a chain:
 
-<!-- section:content-14 -->
+1. It looks up how your company defines revenue.
+2. It compares the two weeks, and confirms the drop.
+3. It splits the change by region, product and channel, and finds that most of it is one product in the north.
+4. It checks stock for that product, and sees that it ran out on Thursday.
+5. It answers in three sentences, with the chart and the SQL of each step.
 
-## The Pattern Behind the Frustration
+Step 4 is the part that BI leaves to you. No one asked about stock. The agent had a reason to look.
 
-What teams describe in these discussions is not one company's bad luck. The same shape recurs: a dashboard is commissioned, built, reviewed once, and then quietly stops being opened — not because the numbers are wrong, but because the question moved and the dashboard did not.
-
-The cost of that is easy to miss because it never shows up as a failure. Nobody files a ticket saying the dashboard went stale. The team simply routes around it, asks an analyst, waits, and makes the call a week later than it could have. The loss is the delay, and delay is invisible in every report except the one nobody runs.
-
-That is the real problem statement: the constraint is no longer access to data, it is the time between a question forming and an answer arriving. This is exactly where the shift from traditional BI to more agentic systems begins to make practical sense.
-
-<!-- section:content-15 -->
-
-## What Changes with Agentic Analytics
-
-As we started exploring newer AI-driven systems, the shift felt less like an upgrade and more like a change in mindset. Instead of treating analytics as something you check periodically, agentic systems are designed to operate continuously in the background, monitoring data and responding to changes as they happen.
-
-Rather than asking, “What happened last week?”, you define a goal like improving retention or optimizing revenue. The system then works toward that goal by tracking patterns, detecting anomalies, and surfacing insights without needing constant input. This changes the role of analytics from a tool you consult into something that actively supports how your business runs.
-
-This is why the discussion around **agentic analytics vs. traditional BI tools** is gaining traction, it reflects a shift from query-based workflows to goal-driven systems.
-
-<!-- section:content-16 -->
-
-## From Insights to Actions: The Real Difference
-
-The biggest difference becomes clear when you look at how each approach handles action. Traditional BI stops at insight, which means teams still need to interpret results and decide what to do next. Agentic analytics extends beyond that by connecting insights directly to recommendations or even automated workflows.
-
-In practical terms, if sales drop, a traditional dashboard will highlight the decline, but an agentic system can go further by identifying possible causes, analyzing impacted segments, and suggesting corrective steps. In some cases, it can even trigger alerts or actions automatically, reducing the delay between detection and response.
-
-[According to Gartner](https://www.gartner.com/reviews/market/decision-intelligence-platforms), this shift represents a broader move toward decision intelligence, where analytics systems are expected not just to inform decisions, but to actively support them.
-
-![Infographic showing slow decision processes with dashboards and discussions contrasted with fast, automated decision systems using AI and real-time actions.](https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/agentic-analytics-vs-traditional-bi-tools/ac6443fd99c1448c.png?w=768&h=512)
-
-<!-- section:content-17 -->
-
-## The Hidden Cost of Delayed Decisions
-
-One insight that consistently comes up in real-world discussions is something most teams don’t explicitly measure, the cost of delay. A dashboard might technically provide the right information, but if it takes too long to interpret and act on it, the opportunity is already lost.
-
-Marketing teams, for example, often notice performance drops in dashboards but take hours or days to identify the root cause and respond. By that time, budget inefficiencies or missed opportunities have already impacted results.
-
-This is where **agentic analytics vs. traditional BI tools** becomes a practical decision rather than a conceptual one. It’s not just about what each system can do, but how quickly it enables action when it matters.
+This is also where it can go wrong. If stock levels are not in the database, the agent may offer a weaker reason in the same calm tone. That is why you want to see the steps.
 
 <!-- section:content-4 -->
 
-## Why Most Teams Are Moving Toward a Hybrid Approach
+## How far along is it?
 
-Interestingly, very few teams are looking to completely replace traditional BI. Most discussions suggest a hybrid model, where BI continues to provide structure and reporting, while agentic systems handle monitoring and real-time decision support.
+Less far than the advertising says. [A survey of data agents](https://arxiv.org/abs/2510.23587), revised in November 2026, describes six levels, from no autonomy to full autonomy. Its authors place most systems at the first or second level. A person still designs the process, and the agent works inside it. They found no system that fully plans its own work across many kinds of tasks.
 
-This balance makes sense because different functions have different needs. Finance and compliance teams still require structured reporting and auditability, while growth and operations teams benefit more from systems that can respond dynamically to changes.
+The queries themselves are not perfect either. On BIRD, a public test of database questions, [the best system scores 83.62% and people score 92.96%](https://bird-bench.github.io/).
 
-We’re starting to see this reflected in newer platforms as well. [**Supaboard's agent**](/product/agents) is one example of this middle ground: the familiar dashboards stay, and the agent runs the [scheduled reports and alerts](/product/automations) on its own, which cuts the manual effort without removing visibility. It is priced per editor, with the price published on the [pricing page](/pricing), and viewers are free.
+So be careful with phrases such as "autonomous analytics". Today an agent can run an investigation you start. It can repeat one on a schedule. It cannot decide what your company should care about.
 
-<!-- section:content-18 -->
+<!-- section:content-5 -->
 
-## Where Analytics Is Headed Next
+## What has to be in place first?
 
-If you zoom out, the evolution of analytics follows a clear pattern. It started with descriptive systems that helped teams understand what happened, then moved into predictive models that forecast what might happen next. Now, with agentic analytics, we’re entering a stage where systems start influencing what should happen.
+- **Definitions in writing.** An agent that reads raw column names is guessing. Write what revenue, customer and churn mean. Large teams keep this in a [semantic layer](/blog/what-is-a-semantic-layer), and small teams in plain sentences.
+- **Access to the data behind the "why".** If sales are in one system and stock is in another, connect both.
+- **Read-only access and permissions.** People should see through the agent only what they may see without it.
+- **Questions with known answers.** Ten are enough to find out how good it is, and to notice when a change makes it worse.
 
-This progression reflects a shift in expectations. Businesses no longer want to just analyze data, they want systems that help them react instantly and continuously optimize outcomes. As AI capabilities continue to improve, this expectation will likely become the norm rather than the exception.
+Without the first one, skip the rest. The agent will give three people three numbers for the same question.
 
-<!-- section:content-19 -->
+<!-- section:content-6 -->
 
-## What This Means for Teams and Organizations
+## How can you tell a real one in a demo?
 
-For organizations, this shift means faster decisions, less reliance on manual analysis, and the ability to operate more dynamically. Instead of waiting for reports or periodic reviews, teams can respond to changes in real time, which creates a significant competitive advantage.
+Almost every BI vendor now says "agentic". Three questions sort them.
 
-For teams, the impact is just as important. [Analysts](/blog/will-ai-replace-data-analysts) spend less time building and maintaining dashboards, and more time focusing on strategy and deeper insights. Data teams move toward building intelligent systems rather than static reporting layers, while leaders gain access to insights that are both timely and actionable.
+**Ask something the dashboards do not cover.** An assistant that sits on top of prepared reports does well on prepared topics and then gets stuck. Choose a question from last month that needed an analyst.
 
-<!-- section:content-20 -->
+**Ask why, not what.** "Why did signups fall in March?" needs several queries and a comparison. If you get one chart, or a list of general reasons, it did not investigate.
 
-## Bridging the Gap Between BI and Agentic Analytics
+**Change a definition and ask again.** Say that refunds no longer count. The next answer should use the new rule, everywhere, without anyone rebuilding a report.
 
-As teams start moving beyond static dashboards, one pattern becomes clear: most organizations aren’t looking to completely replace their BI stack, they’re looking to extend it. They want to keep the visibility and structure that BI provides, while adding a layer that helps them move faster and act with more confidence.
+Then ask to see the SQL of every step. A tool that cannot show it is asking for trust it has not earned. Our [12 demo questions](/blog/how-to-evaluate-ai-bi-tools) go further.
 
-This is where newer platforms, like the ones in our [roundup of AI BI tools](/blog/best-ai-bi-tools), are starting to feel relevant. Supaboard is the one AI agent that does the whole analyst job on your own database. Instead of forcing a trade-off between dashboards and automation, it does both: it answers questions on live data with the SQL shown, builds the [AI-generated dashboards](/product/dashboards), and runs alerts as SQL checks on a schedule, with a step after each one that explains what moved and why. It also learns your definitions from corrections, so the next answer starts from them.
+<!-- section:content-7 -->
 
-In practice, this means you’re not abandoning familiar workflows. You’re augmenting them. Teams can still build and share dashboards, but they’re no longer limited to checking them periodically. The system becomes more proactive, helping ensure that important signals don’t go unnoticed and that decisions don’t get delayed.
+## Which platforms offer agentic analytics?
 
-For teams exploring the shift from traditional BI to more agentic systems, this kind of approach often feels like a more practical starting point, evolving the way analytics works, rather than replacing it entirely.
+| Platform | How it works | Limit or price to know |
+| --- | --- | --- |
+| Databricks Genie | Agents on data in Databricks | [150 DBUs a month free per user](https://www.databricks.com/product/pricing/genie), then usage |
+| Snowflake CoWork | Agents on data in Snowflake, can email results | [Usage-based, no rate on the page](https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-intelligence) |
+| Microsoft Fabric data agent | Questions over OneLake | [Read-only, 25 rows per answer](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent) |
+| ThoughtSpot Spotter | Agent on a modeled warehouse | [$25 or $50 per user a month](https://www.thoughtspot.com/pricing), billed yearly |
+| Supaboard | AI data agents on your own database, with dashboards and scheduled reports | [Free, then from $19 per editor a month](/pricing); newer, with a shorter record |
 
-<!-- section:content-12 -->
+Supaboard is ours, so weigh that row accordingly. It fits companies that have a database and no large data team. Its agents [answer with the SQL shown](/product/insights), keep [your rules and your corrections](/product/agents), and run [reports and alerts on a schedule](/product/automations). An alert that explains itself takes two steps today: a check on the number, then a question to the agent.
 
-## Which BI tools are genuinely AI-native, and which added AI later?
+The entry prices are far apart. The smallest Fabric capacity is [$262.80 a month](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/), whoever uses it. ThoughtSpot starts at [$25 per user a month](https://www.thoughtspot.com/pricing) for at least ten users. Supaboard starts at $0, and [$19 per editor a month](https://supaboard.ai/pricing) buys more AI use.
 
-The distinction is architectural, and you can test it in a demo without taking anyone's word for it.
+We list 14 tools with limits and prices in [data agent tools](/blog/data-agent-tools), and the full BI platforms in [AI BI tools compared](/blog/best-ai-bi-tools).
 
-"AI-native" has become a claim every vendor makes, so it needs an operational definition. A tool is AI-native if the language interface is how the product works. It is AI-bolted-on if the language interface is a route to the product's existing query builder — useful, but constrained by everything the underlying model already assumed.
+> "Most data analytics tools are either too complex for everyday users or too basic for meaningful insights. But Supaboard brilliantly bridges this gap." — Karthik Puvvada, Netlify
 
-Three tests that separate them:
+<!-- section:content-8 -->
 
-**Ask a question the dashboards do not cover.** A bolted-on assistant handles questions that map to existing datasets and struggles the moment you leave them, because it is translating into a pre-built model. A native system treats every question the same way.
+## When is traditional BI still the better choice?
 
-**Ask a "why" question.** "Why did signups fall in March" requires decomposition — several queries, compared against each other, with a follow-up chosen based on what the first returned. Retrofitted assistants typically answer the "what" and stop, because multi-step investigation was not in the original architecture.
+- **The report has a fixed form.** Board packs, audits and filings must look the same every time.
+- **The same five numbers matter every day.** Put them on a screen and leave them there.
+- **Your teams do not agree on definitions yet.** An agent will spread the disagreement faster.
+- **You need to prove how a number was made, years later.** A reviewed model in version control does that best.
 
-**Change a metric definition and see what happens.** In a system built around governed definitions, the change propagates everywhere immediately. In one where AI sits on top of pre-built dashboards, you will be editing dashboards for a week.
+Most companies end up with both. The dashboard shows that something moved, and the agent finds out why.
 
-The pattern across the market is straightforward: platforms that predate the current generation of language models have added conversational layers over mature, well-governed query engines — strong on governance and enterprise controls, limited on open-ended investigation. Platforms built after them tend to be the reverse: better at unanticipated questions, younger on governance and permissions.
+<!-- section:content-9 -->
 
-Neither is automatically right. If your analytics is mostly recurring reporting against well-defined metrics, the mature engine matters more than the conversation. If your problem is that people cannot get answers to questions nobody anticipated, the architecture is the thing you are actually buying, and a chat box on top of the old model will not fix it.
-
-<!-- section:content-13 -->
-
-## Frequently Asked Questions
+## Frequently asked questions
 
 ### What is agentic analytics?
 
-Agentic analytics describes a system that carries out a multi-step investigation rather than answering a single question. It decomposes what you asked, runs several queries, checks the results against each other, notices when one answer implies a further question, and follows it. Conventional business intelligence stops at the first result and leaves the follow-up to you.
+Agentic analytics is data analysis carried out by an AI agent over several steps. It breaks your question down, runs several queries, checks the results against each other and follows up when one answer raises another question. Traditional business intelligence stops at the first result and leaves the follow-up to you.
 
-### How is agentic analytics different from a chatbot on a dashboard?
+### How is agentic analytics different from traditional BI?
 
-A chat interface layered onto existing dashboards translates your question into the queries someone already built. An agentic system treats every question the same way, whether or not anyone anticipated it. The practical test is a why-question: retrofitted assistants answer what happened and stop, because multi-step investigation was never in the architecture.
+Traditional BI shows prepared dashboards, so it answers the questions their author expected. Agentic analytics starts from your question and works out the steps itself, including ones you did not ask for. You see the difference on "why" questions. BI shows that a number fell, and an agent looks for the cause and shows its queries.
 
-### How can I tell whether a tool is genuinely AI-native?
+### Is agentic analytics the same as a chatbot on a dashboard?
 
-Three demo tests separate them. Ask a question the existing dashboards do not cover. Ask why something changed rather than what changed. Then change a metric definition and see whether it propagates everywhere immediately or leaves you editing dashboards for a week. Vendors claiming AI-native rarely survive all three.
+No. A chat box on a dashboard usually turns your words into a filter or a query on data that somebody prepared. An agentic system can leave that data, run several queries in a row and change its plan after each result. Ask a "why" question in the demo, and count the steps it shows you.
 
 ### Does agentic analytics replace dashboards?
 
-No. Dashboards remain good at one thing: a small, stable set of numbers a team watches continuously. What changes is that they stop being the answer to every possible question. Agentic analytics removes the incentive to build a permanent view for every recurring question, which is what causes dashboard sprawl.
+No. Dashboards are good at a small, steady set of numbers that a team watches all the time. What changes is the long list of dashboards built for one question and opened twice. Those questions can go to the agent, and you keep the few dashboards that people really look at every day.
 
-### What does agentic analytics need to work properly?
+### What does agentic analytics need to work well?
 
-Governed metric definitions. An agent that resolves your question against raw column names is guessing, and it will guess fluently and confidently. A semantic layer supplies the business meaning the agent cannot infer from schema alone, which is the difference between an answer you can act on and one you have to verify.
+Written definitions come first, because an agent that reads raw column names is guessing at their meaning. After that it needs read-only access to the systems behind the question, permissions that match your own, and about ten questions with known answers. Those let you measure how often it is right before others rely on it.
 
 ### Is agentic analytics suitable for a small team?
 
-It suits small teams particularly well, because the constraint agentic analytics removes is analyst time. A company with no dedicated data staff gains the most from a system that runs an investigation unaided. Larger organisations often gain more from the governance layer than from the autonomy itself.
-
-<!-- section:content-21 -->
-
-## Final Thoughts
-
-Traditional BI tools played a crucial role in helping organizations become data-driven by making information accessible, structured, and reliable. But as the pace of business increases, visibility alone is no longer enough.
-
-Agentic [analytics](/blog/best-ai-bi-tools) builds on that foundation by reducing the gap between insight and action, allowing systems to not just report on data but actively support decision-making. The shift is subtle but significant, you move from checking dashboards to working with systems that continuously analyze, adapt, and respond.
-
-That’s ultimately why the conversation around **agentic analytics vs. traditional BI tools** matters. It’s not just about choosing a better tool, but about adopting a model that aligns more closely with how modern teams need to operate.
+Yes, often more than for a large one. A company with no analyst gains the most when software can run an investigation by itself. Start with one database, ten definitions and one person who reads the wrong answers. Larger companies usually spend more of the effort on permissions and on agreeing what each metric means.

@@ -1,15 +1,15 @@
 ---
 slug: ai-data-analyst
 status: published
-title: 'One AI Agent for the Whole Analyst Job: Tools Compared (2026)'
+title: 'AI Data Analyst Tools: How They Work, What They Cost (2027)'
 description: >-
-  An AI data analyst answers questions against governed definitions instead of
-  raw schema. How it works, what it automates, and what it cannot.
+  An AI data analyst answers business questions from your live data. How it works,
+  what it cannot do, and five tools compared with prices from January 2027.
 category: engineering
 tags:
   - Analytics
 publishedAt: '2026-06-29'
-updatedAt: '2026-08-28'
+updatedAt: '2027-01-02'
 readMinutes: 15
 readLabel: 15 Min Read
 author:
@@ -37,7 +37,7 @@ sections:
   - id: content-4
     heading: 'What can an AI data analyst do, and what can''t it do yet?'
   - id: content-5
-    heading: What are the best AI data analyst tools in 2026?
+    heading: What are the best AI data analyst tools in 2027?
   - id: content-6
     heading: How do you choose an AI data analyst?
   - id: content-12
@@ -134,7 +134,7 @@ tldr:
   - >-
     A demo that goes from upload to recommendation without naming the question
     is showing you the easy part.
-statsCount: 0
+statsCount: 5
 ---
 
 <!-- section:content-1 -->
@@ -197,23 +197,23 @@ It can be wrong without governance. Without role-based access and audit logs, yo
 
 It hallucinates on hard statistics. Ask for a sum or a group-by and it's reliable. Ask for "a three-month forecast using exponential smoothing" and several tools will produce confident, polished, wrong numbers. Sanity-check anything past basic aggregation before it leaves your screen.
 
-The practical posture: treat it like a fast junior analyst, not an oracle. Ask it to show its work and check the totals against the source until you trust it.
+Treat it like a fast junior analyst, not an oracle. Ask it to show its work and check the totals against the source until you trust it.
 
 <!-- section:content-5 -->
 
-## What are the best AI data analyst tools in 2026?
+## What are the best AI data analyst tools in 2027?
 
-The field splits roughly into agentic BI platforms, incumbents that added an AI layer, and lightweight tools for file-based analysis. Below are five worth knowing, with who each fits, one real strength, and one real weakness. Prices change and some are consumption-based, so treat the numbers as a starting point and confirm before you buy.
+The field splits roughly into agentic BI platforms, incumbents that added an AI layer, and lightweight tools for file-based analysis. Below are five worth knowing, one of them ours, with who each fits, one real strength, and one real weakness. Prices change and some are consumption-based, so treat the numbers as a starting point and confirm before you buy.
 
-All prices below are the vendors' own published rates as of August 2026 (Supaboard's as of October 2026).
+All prices below come from the vendors' own pages, read on 2 January 2027.
 
 | Tool | Best for | One real strength | One real weakness | Starting price |
 | --- | --- | --- | --- | --- |
 | **Supaboard** | Operators at companies with 50 to 500 staff that run on a database but have no data team | One agent for the whole analyst job, taught your own definitions and scored on your own questions; works with imperfect schemas | Newer, with a shorter track record than the incumbents | Free plan; then $19/editor/mo Starter, $99 Individual, $249 Business (billed monthly); $16, $83 and $208 billed yearly; viewers are free |
-| **ThoughtSpot** | Mid-market and enterprise that wants search-driven, governed self-serve at scale | Mature, patented search with the Spotter agent on large governed datasets | Per-query consumption pricing (Spotter capped at 25 queries/user/mo on Pro) gets hard to forecast | $25/user/mo (Essentials), $50/user/mo (Pro) |
-| **Power BI Copilot** | Teams already standardized on Microsoft 365 and Fabric | Generates DAX, report pages, and narratives inside a tool you already own | Requires Fabric capacity (F64 ~$5,250/mo) or PPU; quality collapses on poorly modeled data | Fabric F2 ~$262/mo or PPU ~$20/user/mo (Power BI Pro alone won't run Copilot) |
-| **Julius AI** | Solo operators and small teams doing file-based analysis | Strong with messy spreadsheets; fast, clean auto-charts; shows the Python | File-first; live database connectors only on Business at $375/mo; not a governed team layer | $35/mo (Plus), $45/mo (Pro) |
-| **Hex** | Data teams that write SQL and Python and want to share polished results | Notebook Agent on governed context; excellent for deep, reproducible analysis | Built for technical users; hybrid compute pricing is less predictable | $24 to $36/editor/mo, plus compute |
+| **ThoughtSpot** | Mid-market and enterprise that wants search-driven, governed self-serve at scale | Mature, patented search with the Spotter agent on large governed datasets | Needs modeled data; unlimited model tokens only on Pro and Enterprise | [$25/user/mo Essentials, $50/user/mo Pro](https://www.thoughtspot.com/pricing), billed yearly |
+| **Power BI Copilot** | Teams already standardized on Microsoft 365 and Fabric | Generates DAX, report pages, and narratives inside a tool you already own | Needs a paid Fabric or Premium capacity; quality collapses on poorly modeled data | [$14/user/mo for Pro](https://www.microsoft.com/en-us/power-platform/products/power-bi/pricing), plus a capacity [from $262.80/mo](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/) |
+| **Julius AI** | Solo operators and small teams doing file-based analysis | Strong with messy spreadsheets; fast, clean auto-charts; shows the Python | Built around files and one person; not a governed team layer | [$20/mo Plus, $45/mo Pro, $450/mo Business](https://julius.ai/pricing) |
+| **Hex** | Data teams that write SQL and Python and want to share polished results | Notebook Agent on governed context; excellent for deep, reproducible analysis | Built for technical users; larger compute is billed on top | [$36/editor/mo Professional, $75 Team](https://hex.tech/pricing) |
 
 ### Supaboard
 
@@ -223,19 +223,19 @@ It queries [12 databases and warehouses](/product/data-connections) live and rea
 
 ### ThoughtSpot
 
-ThoughtSpot suits mid-market and enterprise teams that want governed, search-driven self-serve across large datasets. Its Spotter agent (Spotter 3 as of 2026) lets business users ask in plain English and get governed answers on live data, and the search engine is mature and patented. The weakness is the bill. Essentials runs $25/user/mo and Pro $50/user/mo, but Pro caps Spotter at 25 queries per user per month and bills per-query beyond that, and background system queries quietly eat into your allotment. Budgeting gets hard as usage grows, and it expects clean, well-modeled data to perform. There's a StartupSpot program (flat $12,999/year for early-stage startups) if you qualify.
+ThoughtSpot suits mid-market and enterprise teams that want governed, search-driven self-serve across large datasets. Its Spotter agent lets business users ask in plain English and get governed answers on live data, and the search engine is mature and patented. The weakness is the preparation. It expects clean, well-modeled data, and somebody has to build that model. Essentials is [$25 per user a month for 10 to 50 users, and Pro is $50](https://www.thoughtspot.com/pricing), billed yearly. Unlimited model tokens come with Pro and Enterprise only, so ask how much use Essentials covers.
 
 ### Power BI Copilot
 
-Power BI Copilot is the obvious pick if you already live in Microsoft 365 and Fabric. Copilot writes DAX from a description, builds whole report pages from a prompt, and summarizes visuals in plain English, inside a tool your finance team probably opens daily, with nothing new to buy and little to learn. The catch is the entry toll: Copilot needs Fabric capacity (the practical org-wide entry is F64 at roughly $5,250/month) or Premium Per User, and a plain Power BI Pro license at about $14/user/mo won't run it. Accuracy also depends almost entirely on a clean semantic model with good field names and synonyms; point it at columns named "Col1" and you get confident nonsense. And Microsoft is retiring the older Q&A natural-language feature in December 2026, so Copilot is the forward path whether or not your models are ready.
+Power BI Copilot is the obvious pick if you already live in Microsoft 365 and Fabric. Copilot writes DAX from a description, builds whole report pages from a prompt, and summarizes visuals in plain English, inside a tool your finance team probably opens daily, with little to learn. The catch is the entry toll. [Copilot needs a paid Fabric or Premium capacity](https://learn.microsoft.com/en-us/power-bi/create-reports/copilot-introduction), and a Pro license alone won't run it. The smallest capacity, F2, is [$262.80 a month](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/), and the larger F64 is $8,409.60 pay-as-you-go. Accuracy also depends almost entirely on a clean semantic model with good field names and synonyms; point it at columns named "Col1" and you get confident nonsense.
 
 ### Julius AI
 
-Julius AI fits solo operators, analysts, and small teams who mostly work from spreadsheets and CSVs. You upload a file, ask in plain English, and it writes and runs Python under the hood, returning clean charts and the Python so you can verify it. Its real strength is messy, real-world spreadsheets: it handles inconsistent date formats, stray whitespace, and mixed column types without complaint, and the default visualizations look good. The weakness is that it's file-first. Live database connectors only arrive on the Business plan at $375/month, an eightfold jump from Pro at $45, and it's an analysis tool for individuals rather than a governed BI layer for a team. Like all of these, it can hallucinate on complex statistical work, so check anything beyond basic aggregation.
+Julius AI fits solo operators, analysts, and small teams who mostly work from spreadsheets and CSVs. You upload a file, ask in plain English, and it writes and runs Python under the hood, returning clean charts and the Python so you can verify it. Its real strength is messy, real-world spreadsheets: it handles inconsistent date formats, stray whitespace, and mixed column types without complaint, and the default visualizations look good. The weakness is that it's file-first. [Plus is $20 a month, Pro $45 and Business $450](https://julius.ai/pricing), so a team pays ten times what one person does. The page is not clear about which plan includes live database connections. It's an analysis tool for individuals, and it gives a team no shared definitions. Like all of these, it can hallucinate on complex statistical work, so check anything beyond basic aggregation.
 
 ### Hex
 
-Hex is for data teams that already write SQL and Python and want to move faster while sharing results with non-technical stakeholders. Its Notebook Agent (powered by Claude Sonnet 4) takes a prompt, writes SQL against your live warehouse schema, runs it, and builds a chart, all inside a collaborative notebook you can publish as an interactive app. For deep, reproducible analysis by people who can read code, it's excellent. The weakness is the flip side: it's built for data people, so for a non-technical founder who just wants a quick number, it's more tool than they need, and the hybrid pricing ($24 to $36 per editor per month plus pay-as-you-go compute) is harder to forecast than a seat price alone. For a wider field, including the visualization-heavy incumbents, our roundup of the [best AI BI tools](/blog/best-ai-bi-tools) covers more ground.
+Hex is for data teams that already write SQL and Python and want to move faster while sharing results with non-technical stakeholders. Its Notebook Agent takes a prompt, writes SQL against your live warehouse schema, runs it, and builds a chart, all inside a collaborative notebook you can publish as an interactive app. For deep, reproducible analysis by people who can read code, it's excellent. The weakness is the flip side: it's built for data people, so for a non-technical founder who just wants a quick number, it's more tool than they need, and the price has two parts: [$36 or $75 per editor a month](https://hex.tech/pricing), plus larger compute by the minute. For a wider field, including the visualization-heavy incumbents, see [data agent tools by price and limits](/blog/data-agent-tools) and our comparison of [AI BI tools](/blog/best-ai-bi-tools).
 
 <!-- section:content-6 -->
 
