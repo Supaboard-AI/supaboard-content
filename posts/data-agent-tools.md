@@ -11,13 +11,15 @@ author:
   avatar: >-
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
-  url: 'https://supaboard.ai/og/default.png'
+  url: >-
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/data-agent-tools/f191cb7a5ff7290c.png
   alt: >-
-    "Data Agent Tools in 2027: Where They Run, What They Cost", a Supaboard blog
-    post
-  width: 1920
-  height: 1080
-ogImage: 'https://supaboard.ai/og/default.png'
+    "Data Agent Tools in 2027: Where They Run, What They Cost" — Supaboard blog
+    cover
+  width: 1600
+  height: 900
+ogImage: >-
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/421bc7746b15131f.png
 featured:
   choice: null
   trending: null

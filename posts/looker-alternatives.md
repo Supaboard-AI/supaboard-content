@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/looker-alternatives/ca0631c0126c05b9.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/looker-alternatives/9aa1534b9d3863eb.png
   alt: >-
-    "Best Looker Alternatives for Modern Analytics in 2026" — Supaboard blog
+    "Looker Alternatives (2027): BI Tools Without the LookML" — Supaboard blog
     cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/cf30d5ea0f4e5de2.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/0f01a2a19a481718.png
 sections:
   - id: content-1
     heading: Why Teams Are Searching for Looker Like Analytics Tools

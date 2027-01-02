@@ -20,12 +20,12 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/926ad2ca51463a87.png
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/power-bi-vs-tableau/daf232e543bdae6b.png
-  alt: '"Power BI vs Tableau: Which is Better in 2026?" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/power-bi-vs-tableau/9431bc88e72457ec.png
+  alt: '"Power BI vs Tableau (2027): Pricing, Pros & Cons" — Supaboard blog cover'
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/7b05e93058b5ca95.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/111503ed06454353.png
 sections:
   - id: content-1
     heading: 'Introduction: Why Most Power BI vs Tableau Comparisons Fall Short'

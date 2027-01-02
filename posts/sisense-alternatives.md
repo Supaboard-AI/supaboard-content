@@ -19,12 +19,12 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/sisense-alternatives/f136515de28cf467.png
-  alt: '"Sisense Alternatives: 7 BI Tools Compared in 2026" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/sisense-alternatives/d7becf9062f63548.png
+  alt: '"Sisense Alternatives: 7 BI Tools Compared (2027)" — Supaboard blog cover'
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/a18a8c0505be9be0.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/eb3ac14412101e49.png
 sections:
   - id: content-2
     heading: Why do teams look for a Sisense alternative?

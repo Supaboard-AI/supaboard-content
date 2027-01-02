@@ -26,12 +26,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/tableau-alternatives/c954ddc962f173b8.png
-  alt: '"Tableau Alternatives: Top BI Tools Compared in 2026" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/tableau-alternatives/bb986adb27048ba8.png
+  alt: >-
+    "Tableau Alternatives (2027): Which BI Tool Fits Your Team?" — Supaboard
+    blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/a69239d154966789.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/70261aa54f349627.png
 sections:
   - id: content-1
     heading: Introduction

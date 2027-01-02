@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/ai-data-analyst/2cec02f6ccd3e190.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/ai-data-analyst/626e7e221dba3365.png
   alt: >-
-    "One AI Agent for the Whole Analyst Job: Tools Compared (2026)" — Supaboard
+    "AI Data Analyst Tools: How They Work, What They Cost (2027)" — Supaboard
     blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/471574a2f1f04d2b.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/27f8c5e0d8f48b4b.png
 sections:
   - id: content-1
     heading: What is an AI data analyst?

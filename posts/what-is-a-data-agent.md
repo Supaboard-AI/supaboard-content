@@ -11,11 +11,13 @@ author:
   avatar: >-
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
-  url: 'https://supaboard.ai/og/default.png'
-  alt: '"What Is a Data Agent? Types, Levels and Examples", a Supaboard blog post'
-  width: 1920
-  height: 1080
-ogImage: 'https://supaboard.ai/og/default.png'
+  url: >-
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/what-is-a-data-agent/d0dbb625e6d9f2b1.png
+  alt: '"What Is a Data Agent? Types, Levels and Examples" — Supaboard blog cover'
+  width: 1600
+  height: 900
+ogImage: >-
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/05d20b2f9ed94af4.png
 featured:
   choice: null
   trending: null

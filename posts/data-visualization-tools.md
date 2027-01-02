@@ -20,12 +20,12 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/data-visualization-tools/4e866b7950110ff7.png
-  alt: '"Data Visualization Tools: A 2026 Buyer''s Guide" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/data-visualization-tools/e1b8c655d63d8c4e.png
+  alt: '"10 Best Data Visualization Tools in 2027 (Compared)" — Supaboard blog cover'
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/0e36ebe66701163a.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/f394f88e0df3deec.png
 sections:
   - id: content-1
     heading: Introduction

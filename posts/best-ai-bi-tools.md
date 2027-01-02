@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/best-ai-bi-tools/2d86fc8ae7cac136.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/best-ai-bi-tools/6c3101e50af59d81.png
   alt: >-
-    "Best AI BI Tools in 2026: Features, Pricing, Comparison" — Supaboard blog
+    "Best AI BI Tools in 2027: Prices, Limits and Test Scores" — Supaboard blog
     cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/d8da9b31b01801cd.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/a6be1d354264a97a.png
 sections:
   - id: content-1
     heading: 'The short answer: pick by the kind of team you are'

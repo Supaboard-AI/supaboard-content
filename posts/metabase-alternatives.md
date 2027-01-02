@@ -27,12 +27,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/metabase-alternatives/a8d9c8d6a2f9112b.png
-  alt: '"Metabase Alternatives Compared for 2026" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/metabase-alternatives/83614addf095617a.png
+  alt: >-
+    "Metabase Alternatives (2027): When to Stay, When to Switch" — Supaboard
+    blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/336c4451ee081a1f.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/c4a653e9de66feb6.png
 sections:
   - id: content-1
     heading: Should you move off Metabase?

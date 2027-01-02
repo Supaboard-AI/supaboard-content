@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/spend-analytics/bb898dd8511bff77.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/spend-analytics/b53478118aab80f3.png
   alt: >-
-    "Spend Analytics: Tools, Use Cases and Best Practices" — Supaboard blog
-    cover
+    "Spend Analysis and Spend Analytics: Tools, Steps, Examples" — Supaboard
+    blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/732d57623e19fa74.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/1d12dc998671d24f.png
 sections:
   - id: content-1
     heading: Introduction

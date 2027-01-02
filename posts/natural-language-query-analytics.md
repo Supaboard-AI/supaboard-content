@@ -19,12 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/natural-language-query-analytics/a3a4b0794f50722f.png
-  alt: '"Natural Language Query Analytics: A 2026 Guide" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/natural-language-query-analytics/49d4aa303af6c4b2.png
+  alt: >-
+    "Natural Language Query (NLQ): How It Works, With 12 Examples" — Supaboard
+    blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/d18ce9970d8bd1fa.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/913db25ed0aa8cef.png
 sections:
   - id: content-1
     heading: What is natural language query in analytics?

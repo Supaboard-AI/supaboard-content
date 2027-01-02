@@ -11,11 +11,13 @@ author:
   avatar: >-
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
-  url: 'https://supaboard.ai/og/default.png'
-  alt: '"Chat With Your Database: A Safe Setup in Five Steps", a Supaboard blog post'
-  width: 1920
-  height: 1080
-ogImage: 'https://supaboard.ai/og/default.png'
+  url: >-
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/chat-with-your-database/5a328e8140a503c1.png
+  alt: '"Chat With Your Database: A Safe Setup in Five Steps" — Supaboard blog cover'
+  width: 1600
+  height: 900
+ogImage: >-
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/837b4f05fdb54caf.png
 featured:
   choice: null
   trending: null

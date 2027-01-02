@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/thoughtspot-alternatives/204a2aaf10b793bc.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/thoughtspot-alternatives/d1e960430dbc4be4.png
   alt: >-
-    "Top ThoughtSpot Alternative in 2026: Best Tools Compared" — Supaboard blog
-    cover
+    "ThoughtSpot Alternatives Compared: Setup, Price, AI (2027)" — Supaboard
+    blog cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/d7abafdab144c8ed.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/502954f060b87fab.png
 sections:
   - id: content-1
     heading: Introduction

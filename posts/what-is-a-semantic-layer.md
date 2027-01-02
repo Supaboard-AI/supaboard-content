@@ -20,12 +20,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/what-is-a-semantic-layer/2794f7efb384c2a9.png
-  alt: '"What Is a Semantic Layer? The 2026 Field Guide" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/what-is-a-semantic-layer/376bc51fde3cd0cd.png
+  alt: >-
+    "What Is a Semantic Layer? A Field Guide for AI Analytics" — Supaboard blog
+    cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/2701f17191106716.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/848c9b272524fb94.png
 sections:
   - id: content-1
     heading: What a semantic layer actually is

@@ -20,12 +20,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/agentic-analytics/defecb310ba8786a.png
-  alt: '"Agentic Analytics vs Traditional BI: What Changes" — Supaboard blog cover'
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/agentic-analytics/bad64cef7c03f0da.png
+  alt: >-
+    "Agentic Analytics: What It Is and How It Differs From BI" — Supaboard blog
+    cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/5d57c3f8ecca9d00.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/03fc334c16a2ef68.png
 sections:
   - id: content-1
     heading: What is agentic analytics?

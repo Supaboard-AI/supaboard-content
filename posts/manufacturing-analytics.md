@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/manufacturing-analytics/fe94fc5d100327e2.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/manufacturing-analytics/4750b018a722ccd6.png
   alt: >-
-    "Manufacturing Analytics: Why It Matters More Than Ever in 2026" — Supaboard
-    blog cover
+    "Manufacturing Analytics: Use Cases and Where It Pays Back" — Supaboard blog
+    cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/75ad35e54f0bde7d.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/8fc53c3a8124d014.png
 sections:
   - id: content-1
     heading: Introduction

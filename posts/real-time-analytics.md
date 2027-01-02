@@ -19,14 +19,14 @@ author:
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/6fde3ac6a2ce17a3.jpg
 cover:
   url: >-
-    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/real-time-analytics/cff4c27f68c20e44.png
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/real-time-analytics/8d63e441be75c4b5.png
   alt: >-
-    "What Is a Real-Time Analytics Platform? Complete Guide (2026)" — Supaboard
-    blog cover
+    "What Is a Real-Time Analytics Platform? When You Need One" — Supaboard blog
+    cover
   width: 1600
   height: 900
 ogImage: >-
-  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/c3d34bb313d9dbb6.png
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/9d4708df845a7db2.png
 sections:
   - id: content-1
     heading: Introduction

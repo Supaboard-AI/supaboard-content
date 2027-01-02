@@ -11,11 +11,13 @@ author:
   avatar: >-
     https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/authors/0b5807dfc3694948.jpeg
 cover:
-  url: 'https://supaboard.ai/og/default.png'
-  alt: '"How to Use AI for Data Analysis: A Worked Example", a Supaboard blog post'
-  width: 1920
-  height: 1080
-ogImage: 'https://supaboard.ai/og/default.png'
+  url: >-
+    https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/ai-for-data-analysis/a010aa11da9b2880.png
+  alt: '"How to Use AI for Data Analysis: A Worked Example" — Supaboard blog cover'
+  width: 1600
+  height: 900
+ogImage: >-
+  https://supaboard-landing-content.fra1.digitaloceanspaces.com/blog/og/deaf1830b4ecf5c0.png
 featured:
   choice: null
   trending: null
