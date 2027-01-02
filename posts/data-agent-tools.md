@@ -184,9 +184,9 @@ This is a list, not a ranking. We make one of the tools, Supaboard, so a ranking
 
 Four of them do. They are the obvious first try if you already pay for the platform, because the data and the access rules are there.
 
-**Databricks Genie** answers questions on data in Databricks. Each named user gets [150 DBUs of model usage free every month](https://www.databricks.com/product/pricing/genie). After that you pay for use, with no seat fee. The compute that runs the queries is billed separately, so a busy month costs more than the page suggests. We list [other options if you are not on Databricks](/blog/databricks-genie-alternatives).
+**Databricks Genie** answers questions on data in Databricks. Each named user gets [150 DBUs of model usage free every month](https://www.databricks.com/product/pricing/genie). After that you pay for use, with no seat fee. The compute that runs the queries is billed separately, so a busy month costs more than the page suggests.
 
-**Snowflake CoWork** is the new name of Snowflake Intelligence. It answers over tables and documents, builds charts and dashboards, and can [re-run a saved question and email the result](https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-intelligence). It can also run actions you write yourself. Pricing follows Snowflake's usage model, and the page names no rate. See also [Snowflake Cortex alternatives](/blog/snowflake-cortex-alternatives).
+**Snowflake CoWork** is the new name of Snowflake Intelligence. It answers over tables and documents, builds charts and dashboards, and can [re-run a saved question and email the result](https://docs.snowflake.com/en/user-guide/snowflake-cortex/snowflake-intelligence). It can also run actions you write yourself. Pricing follows Snowflake's usage model, and the page names no rate.
 
 **The Microsoft Fabric data agent** is read-only. It takes up to five sources, and [an answer holds at most 25 rows and 25 columns](https://learn.microsoft.com/en-us/fabric/data-science/concept-data-agent). It supports English only. You need a paid Fabric capacity. The smallest, F2, is [$262.80 a month pay-as-you-go](https://azure.microsoft.com/en-us/pricing/details/microsoft-fabric/) in the default region on Microsoft's page.
 
